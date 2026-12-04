@@ -1617,6 +1617,10 @@ export const blogPosts: BlogPost[] = [
     category: 'Wellness Tips',
     readTime: '7 min read',
     tags: ['back pain shoveling snow', 'snow shoveling', 'lake-effect snow', 'Rochester NY', 'winter injuries', 'injury prevention'],
+    image: '/Shovel%20Smart_%20Winter%20Back%20Care%20Guide.png',
+    imageAlt: "Infographic of a man shoveling snow and holding his low back, titled Shoveling Snow Without Hurting Your Back: A Rochester Winter Guide, with five tips from Oak & Olive Chiropractic: warm up first, push don't lift, don't twist, take breaks in 15-20 minute rounds, and mind your heart, plus the office address and phone number",
+    imageWidth: 1536,
+    imageHeight: 1024,
     content: `
 <p>A couple of months ago we wrote about <a href="/blog/raking-leaves-back-pain-rochester">raking leaves without wrecking your back</a>. Consider this the sequel. The leaves are bagged, the rakes are back in the garage, and Lake Ontario is starting to do what it does every winter. Lake-effect season is here, and with it comes the single most reliable source of winter back pain we see at <a href="/about">Oak &amp; Olive Chiropractic</a>: shoveling snow.</p>
 <p>If you live in Rochester, you already know the drill. A band sets up off the lake, Greece or Irondequoit gets a foot while the next town over gets a dusting, and you're out at 6 AM trying to clear the driveway before work. Rochester averages close to 100 inches of snow in a typical winter, which adds up to a lot of lifting and throwing. The good news is that most shoveling injuries are preventable with a few changes to how you prepare, move, and pace yourself.</p>
