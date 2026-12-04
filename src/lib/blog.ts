@@ -1082,11 +1082,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'tech-neck-neck-pain-rochester-ny',
-    title: "Neck Pain and Tech Neck: Why It's So Common and What Actually Helps",
+    title: 'Tech Neck: Why Phones and Laptops Strain Your Neck (and What Actually Helps)',
     excerpt:
       "Phones, laptops, and long workdays have made neck pain one of the most common complaints we see. Learn what \"tech neck\" really is, why posture alone isn't the whole story, and the simple, proven habits and treatments that actually help.",
     date: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2026-12-03',
     author: 'Dr. Alex',
     category: 'Wellness Tips',
     readTime: '7 min read',
@@ -1688,6 +1688,54 @@ export const blogPosts: BlogPost[] = [
 
 export function getBlogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug)
+}
+
+// Generic tag words that appear on almost every post and say nothing about topic.
+const GENERIC_TAG_WORDS = new Set([
+  'rochester', 'ny', 'chiropractor', 'chiropractic', 'care', 'near', 'me',
+  'treatment', 'relief', 'lyell', 'ave', 'for', 'and', 'the', 'pain',
+  'injury', 'injuries', 'health', 'tips', 'what', 'when', 'see',
+])
+
+function topicWords(post: BlogPost): Set<string> {
+  const words = new Set<string>()
+  for (const tag of post.tags) {
+    for (const w of tag.toLowerCase().split(/[^a-z0-9]+/)) {
+      if (w.length > 2 && !GENERIC_TAG_WORDS.has(w)) words.add(w)
+    }
+  }
+  return words
+}
+
+/**
+ * Topically related posts, so every post (older ones included) gets internal
+ * links from similar posts instead of only from the newest ones. Scores by
+ * shared topic words in tags, plus a small bonus for the same category; ties
+ * go to the newer post. Tops up with recent posts when too few overlap.
+ */
+export function getRelatedPosts(post: BlogPost, count = 3): BlogPost[] {
+  const mine = topicWords(post)
+  const scored = blogPosts
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => {
+      let score = 0
+      topicWords(p).forEach((w) => {
+        if (mine.has(w)) score += 1
+      })
+      if (score > 0 && p.category === post.category) score += 0.5
+      return { p, score }
+    })
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        new Date(b.p.date).getTime() - new Date(a.p.date).getTime()
+    )
+  const related = scored.filter((s) => s.score > 0).slice(0, count).map((s) => s.p)
+  for (const p of getRecentPosts(count + 1)) {
+    if (related.length >= count) break
+    if (p.slug !== post.slug && !related.includes(p)) related.push(p)
+  }
+  return related
 }
 
 export function getRecentPosts(count = 3): BlogPost[] {

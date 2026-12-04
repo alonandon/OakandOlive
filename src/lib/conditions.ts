@@ -108,6 +108,8 @@ export const conditions: Condition[] = [
       'low-back-pain-relief-rochester-ny',
       'low-back-pain-causes-red-flags-rochester-ny',
       'raking-leaves-back-pain-rochester',
+      'snow-shoveling-back-pain-rochester-ny',
+      'sciatica-symptoms-causes-non-surgical-relief',
     ],
   },
   {
@@ -314,6 +316,7 @@ export const conditions: Condition[] = [
       'blood-flow-restriction-training-rochester-ny',
       'iastm-graston-style-soft-tissue-work-rochester-ny',
       'shockwave-therapy-how-it-works-what-to-expect',
+      'cupping-therapy-benefits-myths-rochester-ny',
     ],
   },
   {

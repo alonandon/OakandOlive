@@ -4,7 +4,8 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { buildMetadata, siteConfig } from '@/lib/seo'
 import { breadcrumbSchema, articleSchema } from '@/lib/schema'
-import { blogPosts, getBlogPost, getRecentPosts, formatDate } from '@/lib/blog'
+import { blogPosts, getBlogPost, getRelatedPosts, formatDate } from '@/lib/blog'
+import { conditions, serviceLabels } from '@/lib/conditions'
 
 interface Props {
   params: { slug: string }
@@ -29,7 +30,15 @@ export default function BlogPostPage({ params }: Props) {
   const post = getBlogPost(params.slug)
   if (!post) notFound()
 
-  const relatedPosts = getRecentPosts(3).filter((p) => p.slug !== post.slug).slice(0, 2)
+  const relatedPosts = getRelatedPosts(post, 3)
+
+  // Condition pages that already list this post as further reading, and the
+  // treatments those conditions use. Gives every post links into /conditions
+  // and /services so those pages (and this post) get internal link equity.
+  const relatedConditions = conditions.filter((c) => c.relatedPosts.includes(post.slug))
+  const relatedServiceIds = Array.from(new Set(relatedConditions.flatMap((c) => c.services)))
+    .filter((id) => id in serviceLabels)
+    .slice(0, 4)
 
   const breadcrumb = breadcrumbSchema([
     { name: 'Home', url: siteConfig.url },
@@ -150,7 +159,7 @@ export default function BlogPostPage({ params }: Props) {
                   <p className="font-sans text-xs font-semibold text-bark-muted uppercase tracking-wide mb-1">Written by</p>
                   <p className="font-serif text-lg text-bark">{post.author}</p>
                   <p className="font-sans text-sm text-bark-muted mt-1">
-                    A member of the Oak &amp; Olive Health &amp; Wellness team, serving Rochester, NY and surrounding communities.
+                    Chiropractor at Oak &amp; Olive Chiropractic on Lyell Ave, serving Rochester, Greece, Gates, and Chili.
                   </p>
                 </div>
               </div>
@@ -173,7 +182,7 @@ export default function BlogPostPage({ params }: Props) {
               {/* Recent posts */}
               {relatedPosts.length > 0 && (
                 <div className="bg-cream-50 border border-cream-200 rounded-2xl p-6">
-                  <h2 className="font-serif text-lg text-bark mb-4">More from the Blog</h2>
+                  <h2 className="font-serif text-lg text-bark mb-4">Related Articles</h2>
                   <div className="space-y-4">
                     {relatedPosts.map((related) => (
                       <Link
@@ -194,11 +203,51 @@ export default function BlogPostPage({ params }: Props) {
                 </div>
               )}
 
+              {/* Related conditions & treatments */}
+              {(relatedConditions.length > 0 || relatedServiceIds.length > 0) && (
+                <div className="bg-cream-50 border border-cream-200 rounded-2xl p-6">
+                  {relatedConditions.length > 0 && (
+                    <>
+                      <h2 className="font-serif text-lg text-bark mb-3">Conditions We Treat</h2>
+                      <ul className="space-y-2 mb-5">
+                        {relatedConditions.map((c) => (
+                          <li key={c.slug}>
+                            <Link
+                              href={`/conditions/${c.slug}`}
+                              className="font-sans text-sm text-olive-700 hover:text-olive-900 underline-offset-2 hover:underline"
+                            >
+                              {c.name}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {relatedServiceIds.length > 0 && (
+                    <>
+                      <h2 className="font-serif text-lg text-bark mb-3">Treatments</h2>
+                      <ul className="space-y-2">
+                        {relatedServiceIds.map((id) => (
+                          <li key={id}>
+                            <Link
+                              href={`/services#${id}`}
+                              className="font-sans text-sm text-olive-700 hover:text-olive-900 underline-offset-2 hover:underline"
+                            >
+                              {serviceLabels[id]}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                </div>
+              )}
+
               {/* Service area */}
               <div className="bg-cream-50 border border-cream-200 rounded-2xl p-6">
                 <h2 className="font-serif text-base text-bark mb-3">Serving Rochester, NY</h2>
                 <p className="font-sans text-xs text-bark-muted leading-relaxed">
-                  Oak &amp; Olive Health &amp; Wellness serves clients throughout Greater Rochester including Pittsford, Brighton, Webster, Irondequoit, and beyond. Virtual appointments available across NY State.
+                  Oak &amp; Olive Chiropractic is on Lyell Ave in Rochester, NY, a short drive from Greece, Gates, and Chili.
                 </p>
               </div>
             </aside>

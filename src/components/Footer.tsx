@@ -3,10 +3,10 @@ import Image from 'next/image'
 import { siteConfig } from '@/lib/seo'
 
 const services = [
-  { label: 'Chiropractic Manipulative Therapy', href: '/services#chiropractic' },
+  { label: 'Chiropractic Manipulative Therapy', href: '/services#cmt' },
   { label: 'Blood Flow Restriction Therapy',    href: '/services#bfrt' },
   { label: 'Cupping Therapy',                   href: '/services#cupping' },
-  { label: 'Spinal Decompression Therapy',      href: '/services#decompression' },
+  { label: 'Spinal Decompression Therapy',      href: '/services#flexion-distraction' },
   { label: 'Soft-Tissue Mobilization',          href: '/services#iastm' },
   { label: 'Shockwave Therapy',                 href: '/services#shockwave' },
   { label: 'Nerve Flossing',                    href: '/services#nerve-flossing' },
@@ -41,6 +41,9 @@ export default function Footer() {
             </div>
             <p className="font-sans text-sm text-cream-300 leading-relaxed">
               Rochester&apos;s trusted chiropractic practice. We combine expert spinal care, injury rehabilitation, and hands-on treatment to help you move better, feel better, and live fully.
+            </p>
+            <p className="font-sans text-xs text-cream-300">
+              Formerly Performance Health Clinic of Rochester.
             </p>
           </div>
 

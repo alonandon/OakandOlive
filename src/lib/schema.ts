@@ -8,6 +8,9 @@ export function localBusinessSchema() {
     '@type': 'Chiropractor',
     '@id': `${siteConfig.url}/#practice`,
     name: siteConfig.name,
+    // Old practice name is still searched ("performance health" in Search
+    // Console) — alternateName tells Google it's the same business.
+    alternateName: ['Oak & Olive', 'Performance Health Clinic of Rochester'],
     legalName: 'Performance Health Chiropractic of Rochester, P.C.',
     description: siteConfig.description,
     url: siteConfig.url,
