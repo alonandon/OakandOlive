@@ -44,20 +44,20 @@ export const blogPosts: BlogPost[] = [
 <p>This is the most obvious one, but it's worth saying plainly: if you've been dealing with back or neck pain for more than a week or two — especially if it's not improving with rest — that's worth evaluating. <a href="/services#cmt">Chiropractic manipulative therapy</a> addresses the underlying joint restrictions and muscle imbalances that cause that pain, rather than just masking it. Many patients feel meaningful relief after their first few sessions.</p>
 
 <h2>2. Headaches That Start at the Base of Your Skull</h2>
-<p>Not all headaches originate in your head. Cervicogenic headaches — headaches caused by tension and restriction in the cervical spine — are extremely common, especially among people who sit at desks or look down at screens for hours at a time. If your headaches tend to start at the back of your neck and radiate upward, chiropractic care and soft-tissue work can address the root cause.</p>
+<p>Not all headaches originate in your head. <a href="/blog/neck-headaches-migraines-rochester-ny">Cervicogenic headaches</a> — headaches caused by tension and restriction in the cervical spine — are extremely common, especially among people who sit at desks or look down at screens for hours at a time. If your headaches tend to start at the back of your neck and radiate upward, chiropractic care and soft-tissue work can address the root cause.</p>
 
 <h2>3. Sharp Pain, Tingling, or Numbness Down Your Arm or Leg</h2>
-<p>If you're experiencing shooting pain, tingling, or numbness that travels down your arm or into your leg, this could be a sign of nerve irritation — often related to disc pressure or spinal joint dysfunction. This is exactly the kind of problem that responds well to <a href="/services#flexion-distraction">spinal decompression therapy</a> and <a href="/services#nerve-flossing">nerve flossing techniques</a>. Don't ignore these symptoms; they tend to worsen over time without treatment.</p>
+<p>If you're experiencing shooting pain, tingling, or numbness that travels down your arm or into your leg, this could be a sign of nerve irritation (like <a href="/blog/sciatica-symptoms-causes-non-surgical-relief">sciatica</a>) — often related to disc pressure or spinal joint dysfunction. This is exactly the kind of problem that responds well to <a href="/services#flexion-distraction">spinal decompression therapy</a> and <a href="/services#nerve-flossing">nerve flossing techniques</a>. Don't ignore these symptoms; they tend to worsen over time without treatment.</p>
 
 <h2>4. You Were in a Car Accident or Sports Injury</h2>
-<p>Even "minor" accidents and sports injuries can cause significant soft-tissue and joint damage that doesn't become obvious until days or weeks later. Getting evaluated promptly after an injury gives us the opportunity to treat problems before they become chronic. We commonly treat whiplash, muscle strains, and joint sprains using a combination of <a href="/services#cmt">chiropractic adjustment</a>, <a href="/services#iastm">instrument-assisted soft-tissue mobilization (IASTM)</a>, and <a href="/services#shockwave">shockwave therapy</a>.</p>
+<p>Even "minor" accidents and sports injuries can cause significant soft-tissue and joint damage that doesn't become obvious until days or weeks later. Getting evaluated promptly after an injury gives us the opportunity to treat problems before they become chronic. We commonly treat <a href="/blog/auto-accident-chiropractor-rochester-ny">whiplash</a>, muscle strains, and joint sprains using a combination of <a href="/services#cmt">chiropractic adjustment</a>, <a href="/services#iastm">instrument-assisted soft-tissue mobilization (IASTM)</a>, and <a href="/services#shockwave">shockwave therapy</a>.</p>
 
 <h2>5. You Feel Stiff, Off-Balance, or Like You're Compensating in Your Movement</h2>
 <p>If you notice that you're favoring one side, that your posture has shifted, or that everyday movements like bending or reaching feel awkward or restricted, these are signs that your musculoskeletal system is compensating for something. A thorough chiropractic evaluation can identify those patterns and create a plan to correct them before they compound into bigger problems.</p>
 
 <h2>What to Expect at Your First Visit</h2>
 <p>Your first appointment at Oak &amp; Olive Chiropractic is a conversation as much as it is an examination. We'll talk through your health history, the specific concerns that brought you in, and your goals. We'll do a postural and movement assessment, and if indicated, a spinal evaluation. From there, we build a care plan tailored specifically to you — not a generic protocol.</p>
-<p>Most patients leave their first visit with a clear understanding of what's going on in their body and a realistic picture of how we're going to address it. Many also receive their first treatment that same day.</p>
+<p>Most patients leave their first visit with a clear understanding of what's going on in their body and a realistic picture of how we're going to address it. Many also receive their first treatment that same day. If you're curious what that feels like, here's <a href="/blog/chiropractic-adjustment-rochester-ny">what a chiropractic adjustment actually involves</a>.</p>
 
 <p>If any of these signs sound familiar, <a href="/contact">book a consultation</a> at our Rochester, NY office. We proudly serve Greece, Gates, Spencerport, Brighton, and the surrounding communities.</p>
     `.trim(),
@@ -78,11 +78,11 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 1536,
     imageHeight: 1024,
     content: `
-<p>One of the most common frustrations I hear from new patients is this: "I've tried everything, and nothing has worked long-term." They've done physical therapy. They've taken anti-inflammatories. They may have had cortisone injections. And yet the pain — in their heel, their Achilles, their rotator cuff, their knee — keeps coming back. For many of these patients, <a href="/services#shockwave">shockwave therapy</a> is the answer they've been looking for.</p>
+<p>One of the most common frustrations I hear from new patients is this: "I've tried everything, and nothing has worked long-term." They've done physical therapy. They've taken anti-inflammatories. They may have had cortisone injections. And yet the pain — in their heel, their Achilles, their rotator cuff, their knee — <a href="/blog/fall-chronic-pain-shockwave-therapy-rochester">keeps coming back</a>. For many of these patients, <a href="/services#shockwave">shockwave therapy</a> is the answer they've been looking for.</p>
 
 <h2>What Is Shockwave Therapy?</h2>
 <p>Shockwave therapy (also called extracorporeal shockwave therapy, or ESWT) uses high-energy acoustic waves delivered through a handheld device to the affected area of the body. These pressure waves stimulate the body's natural healing response — increasing blood flow, breaking down calcific deposits, and triggering the regeneration of tendon and soft tissue cells.</p>
-<p>Unlike surgery or injections, shockwave therapy is non-invasive. There's no downtime, no needles, and no medication involved. Sessions typically last 10–15 minutes, and most patients notice meaningful improvement within 3–5 treatments.</p>
+<p>Unlike surgery or injections, shockwave therapy is non-invasive. There's no downtime, no needles, and no medication involved. Sessions typically last 10–15 minutes, and most patients notice meaningful improvement within 3–5 treatments. For a step-by-step look at a visit, see <a href="/blog/shockwave-therapy-how-it-works-what-to-expect">how shockwave therapy works and what to expect</a>.</p>
 
 <h2>What Conditions Respond Well to Shockwave?</h2>
 <p>Shockwave therapy has strong clinical evidence behind it for a number of chronic musculoskeletal conditions, including:</p>
@@ -100,7 +100,7 @@ export const blogPosts: BlogPost[] = [
 <p>Understanding why shockwave works requires understanding why these conditions become chronic in the first place. Tendons have relatively poor blood supply compared to muscles, which means they heal slowly — and sometimes incompletely. Over time, the tissue can become disorganized and degenerated rather than properly repaired. Standard anti-inflammatory treatments (ice, NSAIDs, cortisone) reduce pain temporarily but don't address the underlying tissue quality. Shockwave does. It essentially "restarts" the healing process in tissue that has become stuck in a chronic state.</p>
 
 <h2>Is Shockwave Therapy Right for You?</h2>
-<p>Shockwave is most effective for pain that has been present for at least 3–6 months and hasn't fully responded to other conservative treatments. It's generally not recommended for acute injuries (less than 6 weeks old), patients on blood thinners, or pain over areas with active infection or tumors. A thorough evaluation will determine whether it's the right tool for your specific condition — and it's often used alongside other treatments like <a href="/services#cmt">chiropractic adjustment</a>, <a href="/services#iastm">IASTM</a>, and <a href="/services#exercise">exercise programming</a> for the best results.</p>
+<p>Shockwave is most effective for pain that has been present for at least 3–6 months and hasn't fully responded to other conservative treatments. It's generally not recommended for acute injuries (less than 6 weeks old), patients on blood thinners, or pain over areas with active infection or tumors. A thorough evaluation will determine whether it's the right tool for your specific condition — and it's often used alongside other treatments like <a href="/services#cmt">chiropractic adjustment</a>, <a href="/services#iastm">IASTM</a>, and <a href="/services#exercise">exercise programming</a> for the best results. For tendons that need strengthening but can't handle heavy loads yet, <a href="/blog/blood-flow-restriction-training-rochester-ny">blood flow restriction training</a> is another good partner.</p>
 
 <p>If you're dealing with stubborn tendon or soft-tissue pain that hasn't responded to treatment, <a href="/contact">reach out to schedule an evaluation</a> at Oak &amp; Olive Chiropractic in Rochester, NY. We'd be happy to talk through whether shockwave therapy makes sense for you.</p>
     `.trim(),
@@ -126,17 +126,17 @@ export const blogPosts: BlogPost[] = [
 <h2>What Actually Happens to Your Spine When You Sit</h2>
 <p>The human spine is not designed for prolonged static loading. When you sit — especially with a forward head posture looking at a screen — a cascade of biomechanical changes occurs:</p>
 <ul>
-<li><strong>Disc compression increases.</strong> Intradiscal pressure is actually higher when sitting than when standing. Over time, this can accelerate disc degeneration and contribute to disc bulges or herniations.</li>
+<li><strong>Disc compression increases.</strong> Intradiscal pressure is actually higher when sitting than when standing. Over time, this can accelerate disc degeneration and contribute to <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">disc bulges or herniations</a>.</li>
 <li><strong>Hip flexors shorten and tighten.</strong> The psoas and iliacus muscles, which connect your spine to your femur, adaptively shorten when held in a flexed position for hours. This pulls your lumbar spine forward and contributes to lower back pain and poor movement patterns.</li>
 <li><strong>Glutes inhibit.</strong> Sitting essentially "turns off" your gluteal muscles — the primary stabilizers of your pelvis and lower back. Weak, inhibited glutes force your lower back to compensate, contributing to chronic strain.</li>
-<li><strong>Forward head posture loads the cervical spine.</strong> For every inch your head moves forward of your shoulders, the effective weight on your cervical spine increases by roughly 10 pounds. At a moderate forward head position, that's an additional 30–40 lbs of force on the joints and muscles of your neck — all day, every day.</li>
+<li><strong>Forward head posture loads the cervical spine.</strong> For every inch your head moves forward of your shoulders, the effective weight on your cervical spine increases by roughly 10 pounds. At a moderate forward head position, that's an additional 30–40 lbs of force on the joints and muscles of your neck — all day, every day. This is what people mean by <a href="/blog/tech-neck-neck-pain-rochester-ny">tech neck</a>.</li>
 </ul>
 
 <h2>The Warning Signs to Watch For</h2>
 <p>These structural changes don't happen overnight, but they accumulate. The early warning signs include:</p>
 <ul>
 <li>Stiffness or aching in the lower back, especially after long periods of sitting or upon standing</li>
-<li>Tension headaches originating at the base of the skull</li>
+<li><a href="/blog/neck-headaches-migraines-rochester-ny">Tension headaches originating at the base of the skull</a></li>
 <li>Tightness or reduced range of motion when turning your head</li>
 <li>Burning or fatigue between the shoulder blades</li>
 <li>Numbness or tingling in the hands or fingers</li>
@@ -152,7 +152,7 @@ export const blogPosts: BlogPost[] = [
 <p>Your monitor should be at eye level so your head isn't tilting down. Your chair height should allow your hips and knees to be at roughly 90 degrees with feet flat on the floor. Your keyboard and mouse should be close enough that your shoulders aren't rounded forward. These aren't luxury adjustments — they're biomechanical necessities for anyone spending significant time at a desk.</p>
 
 <h3>Strengthen the Right Muscles</h3>
-<p>Hip flexor stretching, glute activation exercises, and deep neck flexor strengthening are the three most important corrective targets for desk workers. A customized <a href="/services#exercise">exercise programming</a> plan can address your specific patterns — we build these as part of chiropractic care at Oak &amp; Olive so that your progress between visits sticks.</p>
+<p>Hip flexor stretching, glute activation exercises, and deep neck flexor strengthening are the three most important corrective targets for desk workers. A customized <a href="/services#exercise">exercise programming</a> plan can address your specific patterns — we build these as part of chiropractic care at Oak &amp; Olive so that your progress between visits sticks. Here's more on <a href="/blog/chiropractic-nutrition-coaching-rochester-ny">how we build exercise and nutrition plans</a> alongside care.</p>
 
 <h3>Get a Chiropractic Evaluation</h3>
 <p>If you've already accumulated significant postural strain, spinal joint restrictions, or muscle imbalances, self-care alone has limits. <a href="/services#cmt">Chiropractic manipulative therapy</a> restores mobility to restricted spinal segments, <a href="/services#iastm">instrument-assisted soft-tissue mobilization</a> addresses the fascial and muscular components, and a structured treatment plan can reverse patterns that years of desk work have created.</p>
@@ -204,8 +204,8 @@ export const blogPosts: BlogPost[] = [
 <p>Clinical practice guidelines support spinal manipulation as part of the treatment of:</p>
 <ul>
 <li>Acute and chronic <a href="/conditions">low back pain</a></li>
-<li>Mechanical neck pain</li>
-<li>Some headache disorders, particularly cervicogenic headaches</li>
+<li>Mechanical <a href="/blog/neck-pain-relief-rochester-ny">neck pain</a></li>
+<li>Some headache disorders, particularly <a href="/blog/neck-headaches-migraines-rochester-ny">cervicogenic headaches</a></li>
 </ul>
 <p>The greatest improvements are typically seen when chiropractic care is combined with:</p>
 <ul>
@@ -219,7 +219,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Common Summer Injuries We See</h2>
 <p>During the warmer months, patients frequently visit our office with:</p>
 <ul>
-<li>Low back pain after yard work</li>
+<li><a href="/blog/low-back-pain-relief-rochester-ny">Low back pain</a> after yard work</li>
 <li>Neck pain from long drives</li>
 <li>Shoulder discomfort from overhead activities</li>
 <li>Muscle strains after returning to recreational sports</li>
@@ -250,7 +250,7 @@ export const blogPosts: BlogPost[] = [
 <p>At Oak &amp; Olive Chiropractic, we focus on identifying the source of your pain and creating a personalized treatment plan that may include chiropractic adjustments, soft tissue therapy, rehabilitation exercises, and education to help you recover and stay active.</p>
 
 <h2>Stay Active All Summer Long</h2>
-<p>Summer should be spent enjoying Rochester's parks, trails, golf courses, and outdoor events — not sitting on the sidelines because of pain.</p>
+<p>Summer should be spent enjoying Rochester's parks, trails, golf courses, and <a href="/blog/surviving-rochester-summer-festival-season">outdoor events</a> — not sitting on the sidelines because of pain.</p>
 <p>If you're experiencing back pain, neck pain, headaches, or muscle stiffness after outdoor activities, Oak &amp; Olive Chiropractic provides evidence-based chiropractic care designed to help you move better and get back to doing what you enjoy.</p>
 <p><a href="/contact">Schedule an appointment today</a> and let us help you stay healthy, active, and pain-free this summer.</p>
     `.trim(),
@@ -287,7 +287,7 @@ export const blogPosts: BlogPost[] = [
 <p>These activities can overload muscles and joints that aren't accustomed to the extra demand.</p>
 
 <h2>How Chiropractic Care Can Help</h2>
-<p>Research suggests <a href="/services#cmt">spinal manipulation</a> can be an effective treatment for many types of mechanical <a href="/conditions">low back pain</a> and neck pain. Chiropractic care may help:</p>
+<p>Research suggests <a href="/services#cmt">spinal manipulation</a> can be an effective treatment for many types of mechanical <a href="/conditions">low back pain</a> and <a href="/blog/neck-pain-relief-rochester-ny">neck pain</a>. Chiropractic care may help:</p>
 <ul>
 <li>Improve joint mobility</li>
 <li>Reduce pain and stiffness</li>
@@ -295,14 +295,14 @@ export const blogPosts: BlogPost[] = [
 <li>Support faster return to activity</li>
 <li>Decrease muscle tension</li>
 </ul>
-<p>At Oak &amp; Olive Chiropractic, treatment doesn't stop with an adjustment. We combine hands-on care with individualized exercise recommendations, education, and movement strategies to address the underlying cause of your pain.</p>
+<p>At Oak &amp; Olive Chiropractic, treatment doesn't stop with <a href="/blog/chiropractic-adjustment-rochester-ny">an adjustment</a>. We combine hands-on care with individualized exercise recommendations, education, and movement strategies to address the underlying cause of your pain.</p>
 
 <h2>Tips to Protect Your Spine This Holiday</h2>
 <p>Before celebrating, consider these simple strategies:</p>
 <ul>
 <li>Lift with your legs — not your back.</li>
 <li>Take breaks during long drives.</li>
-<li>Stay hydrated, especially in the summer heat.</li>
+<li>Stay hydrated, especially <a href="/blog/hot-weather-back-pain-rochester">in the summer heat</a>.</li>
 <li>Stretch before yard games or recreational sports.</li>
 <li>Alternate sitting and standing during gatherings.</li>
 <li>Avoid remaining in one position for extended periods.</li>
@@ -311,7 +311,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Celebrate Comfortably This Fourth of July</h2>
 <p>Don't let back or neck pain keep you from enjoying your holiday weekend. Whether you're recovering from an old injury or dealing with new discomfort after your celebrations, chiropractic care may help you get back to doing what you enjoy.</p>
-<p>If you're looking for an experienced chiropractor in Rochester, NY, Oak &amp; Olive Chiropractic provides evidence-based care for back pain, neck pain, headaches, sciatica, sports injuries, and more.</p>
+<p>If you're looking for an experienced chiropractor in Rochester, NY, Oak &amp; Olive Chiropractic provides evidence-based care for back pain, neck pain, headaches, <a href="/blog/sciatica-symptoms-causes-non-surgical-relief">sciatica</a>, sports injuries, and more.</p>
 
 <p><a href="/contact">Schedule your appointment today</a> and enjoy the rest of your summer feeling your best.</p>
     `.trim(),
@@ -337,10 +337,10 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Common Causes of Neck Pain We See in Rochester Patients</h2>
 <ul>
-<li><strong>"Tech neck" and poor posture.</strong> Hours spent looking down at a phone or hunched over a laptop place significant extra load on the cervical spine — sometimes the equivalent of 40+ pounds of force at a forward head angle. This is by far the most common driver of neck pain in our working-age patients.</li>
+<li><strong>"Tech neck" and poor posture.</strong> Hours spent looking down at a phone or hunched over a laptop place significant extra load on the cervical spine — sometimes the equivalent of 40+ pounds of force at a forward head angle. This is by far the most common driver of neck pain in our working-age patients. Our <a href="/blog/tech-neck-neck-pain-rochester-ny">tech neck guide</a> covers it in depth.</li>
 <li><strong>Sleeping position and pillow support.</strong> An unsupportive pillow or an unfamiliar mattress can leave the neck in an awkward position for hours, leading to that stiff, "I slept wrong" ache.</li>
 <li><strong>Muscle strain and overuse.</strong> Weightlifting, yard work, or even carrying a toddler on one hip can strain the muscles that stabilize the neck and upper back.</li>
-<li><strong>Whiplash and auto injuries.</strong> Rochester winters mean icy roads, and rear-end collisions are a frequent cause of acute neck pain and stiffness that can linger for weeks without proper care.</li>
+<li><strong>Whiplash and auto injuries.</strong> Rochester winters mean icy roads, and rear-end collisions are a frequent cause of acute neck pain and stiffness that can linger for weeks without proper care. Here's <a href="/blog/auto-accident-chiropractor-rochester-ny">what to do after a car accident</a>.</li>
 <li><strong>Joint dysfunction and disc issues.</strong> The small facet joints in the cervical spine can become restricted or irritated, and in some cases a disc may bulge and irritate a nearby nerve — causing pain, numbness, or tingling that radiates into the shoulder or arm.</li>
 </ul>
 
@@ -361,7 +361,7 @@ export const blogPosts: BlogPost[] = [
 <li>Neck stiffness that hasn't improved after a few days of rest</li>
 <li>Pain that radiates into your shoulder, arm, or hand</li>
 <li>Numbness, tingling, or weakness in your arm or fingers</li>
-<li>Frequent headaches that seem to start at the base of your skull</li>
+<li>Frequent <a href="/blog/neck-headaches-migraines-rochester-ny">headaches that seem to start at the base of your skull</a></li>
 <li>Neck pain following a car accident, fall, or sports injury</li>
 </ul>
 
@@ -374,7 +374,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Is chiropractic care safe for whiplash from a car accident?</h3>
 <p>Yes — gentle, appropriately dosed chiropractic care is a well-established part of whiplash recovery. We tailor technique and intensity to the acute stage of your injury.</p>
 <h3>Can poor posture from working at a computer really cause neck pain?</h3>
-<p>Absolutely. Forward head posture significantly increases the load on the cervical spine, and it's one of the most common causes of chronic neck tension we treat.</p>
+<p>Absolutely. Forward head posture significantly increases the load on the cervical spine, and it's one of the most common causes of chronic neck tension we treat. See <a href="/blog/desk-job-spine-health-rochester">what sitting 8 hours a day does to your spine</a>.</p>
 
 <p>Dr. Alex Eckert, D.C. is the owner and treating chiropractor at Oak &amp; Olive Chiropractic, 2316 Lyell Ave, Suite 2, Rochester, NY 14606.</p>
 
@@ -397,15 +397,15 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 1536,
     imageHeight: 1024,
     content: `
-<p>Summer in Rochester means one thing after another: the Corn Hill Arts Festival crowds, weekly Party in the Park concerts downtown, America's 250th birthday celebrations along the Genesee, and a concert calendar packed enough to make even a big touring act's Rochester stop feel like a hometown event. If you've spent the last few weekends on your feet at a festival, hauling a lawn chair to a fireworks show, or dancing at an outdoor concert, your body has been working overtime — even if it didn't feel like "exercise" at the time.</p>
+<p>Summer in Rochester means one thing after another: the Corn Hill Arts Festival crowds, weekly Party in the Park concerts downtown, America's 250th birthday celebrations along the Genesee, and a concert calendar packed enough to make even a big touring act's Rochester stop feel like a hometown event. If you've spent the last few weekends on your feet at a festival, hauling a lawn chair to a <a href="/blog/july-4th-chiropractic-care-rochester">fireworks show</a>, or dancing at an outdoor concert, your body has been working overtime — even if it didn't feel like "exercise" at the time.</p>
 <p>At Oak &amp; Olive Chiropractic, right here on Lyell Ave, we see a predictable bump in neck, back, and shoulder complaints every summer once festival season kicks into gear. Here's why — and what you can do about it before your next event.</p>
 
 <h2>Why Festival Season Is Rough on Your Spine</h2>
-<p><strong>Standing on pavement for hours.</strong> Corn Hill's brick streets and downtown sidewalks aren't forgiving. Hours of standing on hard, uneven surfaces changes how your pelvis and lower back absorb impact, which is a common trigger for low back tightness and hip discomfort.</p>
-<p><strong>The lawn chair slouch.</strong> Whether you were camped out for the Independence Day fireworks over the Genesee or catching a show at Party in the Park, low-slung lawn chairs and blankets put your spine into a rounded, unsupported position for extended periods. That's a setup for neck and upper back stiffness the next morning.</p>
+<p><strong>Standing on pavement for hours.</strong> Corn Hill's brick streets and downtown sidewalks aren't forgiving. Hours of standing on hard, uneven surfaces changes how your pelvis and lower back absorb impact, which is a common trigger for <a href="/blog/low-back-pain-relief-rochester-ny">low back tightness</a> and hip discomfort.</p>
+<p><strong>The lawn chair slouch.</strong> Whether you were camped out for the Independence Day fireworks over the Genesee or catching a show at Party in the Park, low-slung lawn chairs and blankets put your spine into a rounded, unsupported position for extended periods. That's a setup for <a href="/blog/neck-pain-relief-rochester-ny">neck and upper back stiffness</a> the next morning.</p>
 <p><strong>Carrying gear.</strong> Coolers, folding chairs, kids, festival bags — all that hauling from parking to the park adds asymmetrical load to your spine and shoulders, especially if you favor one side.</p>
 <p><strong>Concert posture.</strong> A few hours on your feet craning to see the stage, or dancing on uneven grass, works muscles and joints that don't get much use the rest of the year. Fun in the moment, sore two days later — a pattern we hear about often after big outdoor shows.</p>
-<p><strong>Sun, heat, and dehydration.</strong> Dehydration reduces disc hydration and makes muscles more prone to cramping and spasm, which compounds any mechanical strain from standing or carrying gear.</p>
+<p><strong>Sun, heat, and dehydration.</strong> Dehydration reduces disc hydration and makes muscles more prone to cramping and spasm, which compounds any mechanical strain from standing or carrying gear. We dug into the research in our post on <a href="/blog/hot-weather-back-pain-rochester">whether hot weather makes back pain worse</a>.</p>
 
 <h2>Chiropractic Tips for Rochester's Outdoor Event Season</h2>
 <ul>
@@ -444,7 +444,7 @@ export const blogPosts: BlogPost[] = [
 <p>Here's what Homer's hero (and Nolan's marathon runtime) can teach us about taking care of your body.</p>
 
 <h2>1. Even Heroes Need Good Posture</h2>
-<p>Odysseus spent years hunched over the side of a ship, rowing, bracing against storms, and sleeping wherever he could find flat ground. It's a rough way to treat a spine. You don't have to battle a cyclops to end up in the same boat &mdash; hours in a movie theater seat, hunched over a laptop, or slouched in a car for a road trip will do it just fine.</p>
+<p>Odysseus spent years hunched over the side of a ship, rowing, bracing against storms, and sleeping wherever he could find flat ground. It's a rough way to treat a spine. You don't have to battle a cyclops to end up in the same boat &mdash; hours in a movie theater seat, <a href="/blog/desk-job-spine-health-rochester">hunched over a laptop</a>, or slouched in a car for a road trip will do it just fine.</p>
 <p>Before you settle in for a three-hour IMAX epic, a few tips:</p>
 <ul>
 <li>Sit all the way back in the seat so your lower back is supported, not just your shoulders.</li>
@@ -453,10 +453,10 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>2. The Journey Matters as Much as the Destination</h2>
-<p>Odysseus didn't get home in one clean shot. He got blown off course, again and again, and had to adjust the plan every time. That's honestly a pretty accurate description of most recovery plans we build for patients. Nobody's spine "fixes itself" in one visit any more than Odysseus made it home in one afternoon. Consistent care &mdash; adjustments, mobility work, strengthening &mdash; is what turns a decade-long detour into a shorter, steadier path.</p>
+<p>Odysseus didn't get home in one clean shot. He got blown off course, again and again, and had to adjust the plan every time. That's honestly a pretty accurate description of most recovery plans we build for patients. Nobody's spine "fixes itself" in one visit any more than Odysseus made it home in one afternoon. Consistent care &mdash; <a href="/blog/chiropractic-adjustment-rochester-ny">adjustments</a>, mobility work, strengthening &mdash; is what turns a decade-long detour into a shorter, steadier path.</p>
 
 <h2>3. Ten Years at Sea Will Wreck Anyone's Shoulders</h2>
-<p>Rowing, hauling sail lines, sleeping on hard surfaces &mdash; Odysseus's whole crew probably could have used a few rounds of instrument-assisted soft tissue work (we offer that, it's called <a href="/services#iastm">IASTM</a>) and some <a href="/services#cupping">cupping therapy</a> for all that tension. If your own version of "ten years at sea" looks more like a desk job, a physical hobby, or just the general wear of daily life, the same principle applies: tight, overworked muscles and joints don't resolve on their own. They need actual treatment.</p>
+<p>Rowing, hauling sail lines, sleeping on hard surfaces &mdash; Odysseus's whole crew probably could have used a few rounds of instrument-assisted soft tissue work (we offer that, it's called <a href="/services#iastm">IASTM</a>) and some <a href="/services#cupping">cupping therapy</a> for all that tension. If your own version of "ten years at sea" looks more like a desk job, a physical hobby, or just the general wear of daily life, the same principle applies: tight, overworked muscles and joints don't resolve on their own. They need actual treatment. If you're curious what those involve, here's our guide to <a href="/blog/iastm-graston-style-soft-tissue-work-rochester-ny">Graston-style soft tissue work</a> and <a href="/blog/cupping-therapy-benefits-myths-rochester-ny">the truth about cupping</a>.</p>
 
 <h2>4. Coming Home Shouldn't Hurt</h2>
 <p>By the end of The Odyssey, the whole point is relief &mdash; finally being home, finally at rest. That's the goal with chiropractic care too. Not just cracking backs for the sake of it, but getting you back to moving through your life without pain shadowing every step. That's what our full approach &mdash; <a href="/services#cmt">chiropractic manipulation</a>, <a href="/services#flexion-distraction">flexion distraction</a>, <a href="/services#nerve-flossing">nerve flossing</a>, <a href="/services#exercise">exercise programming</a>, and more &mdash; is built around.</p>
@@ -488,8 +488,8 @@ export const blogPosts: BlogPost[] = [
 <h2>Common Causes of Low Back Pain We See in Rochester Patients</h2>
 <p>Every case is different, but a few patterns show up often in our Lyell Ave practice:</p>
 <ul>
-<li><strong>Prolonged sitting</strong> — many of our patients commute or work desk jobs across the Rochester area, and hours in a chair each day put steady strain on the low back.</li>
-<li><strong>Repetitive lifting or yardwork</strong> — especially common in late summer as people tackle home projects, mowing, and gardening.</li>
+<li><strong>Prolonged sitting</strong> — many of our patients commute or work desk jobs across the Rochester area, and <a href="/blog/desk-job-spine-health-rochester">hours in a chair each day</a> put steady strain on the low back.</li>
+<li><strong>Repetitive lifting or yardwork</strong> — especially common in late summer as people tackle home projects, mowing, and gardening, and again in fall and winter with <a href="/blog/raking-leaves-back-pain-rochester">raking leaves</a> and <a href="/blog/snow-shoveling-back-pain-rochester-ny">shoveling snow</a>.</li>
 <li><strong>Muscle imbalances from inactivity or overtraining</strong> — whether you're just starting a fitness routine or you're a dedicated lifter, uneven strength and mobility between the hips, core, and low back is a frequent culprit.</li>
 <li><strong>Old injuries that never fully resolved</strong> — a fender-bender, a fall on the ice last winter, or an old sports injury can leave lingering dysfunction long after the initial pain fades.</li>
 </ul>
@@ -513,6 +513,7 @@ export const blogPosts: BlogPost[] = [
 <li>Pain that radiates into your hip, glute, or down your leg</li>
 <li>Low back pain that flares up with specific movements like bending or lifting</li>
 </ul>
+<p>A few symptoms, like loss of bladder control or progressive leg weakness, need urgent medical care instead. Here are <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">the low back pain red flags to know</a>.</p>
 
 <h2>Serving Rochester and the Surrounding Community</h2>
 <p>Oak &amp; Olive Chiropractic is located at 2316 Lyell Ave, Suite 2, in Rochester, NY, conveniently serving patients throughout Rochester, Gates, Greece, Chili, and the greater Monroe County area. As a neighborhood practice, we're proud to help our Rochester community move and feel better.</p>
@@ -559,7 +560,7 @@ export const blogPosts: BlogPost[] = [
 <p>Long periods of sitting can leave the hips, upper back, neck, and shoulders feeling stiff &mdash; especially when movement breaks disappear from the day. Instead of trying to maintain "perfect posture" for hours, focus on changing positions and moving regularly.</p>
 
 <h3>3. Screen time can contribute to neck and shoulder strain</h3>
-<p>Whether it's a laptop for homework, a tablet, or a phone, screen use often encourages people to gradually lean forward and look down. Over time, that position can contribute to tension in the neck, shoulders, and upper back.</p>
+<p>Whether it's a laptop for homework, a tablet, or a phone, screen use often encourages people to gradually lean forward and look down. Over time, that position can contribute to tension in the neck, shoulders, and upper back. That pattern even has a name: <a href="/blog/tech-neck-neck-pain-rochester-ny">tech neck</a>.</p>
 <p>One simple habit to try is the 20-20-20 rule: every 20 minutes, look at something approximately 20 feet away for about 20 seconds. It's also helpful to encourage regular position changes and short movement breaks during homework or computer time.</p>
 
 <h3>4. Changes in routine can add up</h3>
@@ -587,7 +588,7 @@ export const blogPosts: BlogPost[] = [
 <li>Use a chair that provides appropriate support.</li>
 <li>Encourage kids to change positions instead of staying rigidly in one posture.</li>
 </ul>
-<p>These same principles apply to parents working from home.</p>
+<p>These same principles apply to parents working from home. For a deeper look, see <a href="/blog/desk-job-spine-health-rochester">what sitting 8 hours a day does to your spine</a>.</p>
 
 <h3>Make movement breaks part of the routine</h3>
 <p>One of the simplest ways to combat the effects of prolonged sitting is to move more often. A short walk, stretch, or movement break between homework assignments can help break up long periods in the same position.</p>
@@ -599,14 +600,14 @@ export const blogPosts: BlogPost[] = [
 <h2>When Is It More Than Normal Back-to-School Stiffness?</h2>
 <p>Some mild stiffness can happen when your routine changes. However, it may be worth having persistent symptoms evaluated if you or your child are experiencing:</p>
 <ul>
-<li>Frequent headaches associated with homework or screen time</li>
+<li><a href="/blog/neck-headaches-migraines-rochester-ny">Frequent headaches</a> associated with homework or screen time</li>
 <li>Neck or shoulder pain that doesn't improve</li>
 <li>Ongoing lower back discomfort after sitting</li>
 <li>Noticeably uneven posture</li>
 <li>A head that consistently tilts to one side</li>
 <li>Pain that interferes with normal school, work, sports, or daily activities</li>
 </ul>
-<p>Persistent or worsening symptoms shouldn't simply be ignored.</p>
+<p>Persistent or worsening symptoms shouldn't simply be ignored. Here are <a href="/blog/signs-you-should-see-a-chiropractor-rochester">five signs it's time to see a chiropractor</a>.</p>
 
 <h2>Chiropractic Care for Back-to-School Neck and Back Pain in Rochester, NY</h2>
 <p>At Oak &amp; Olive Chiropractic, we work with patients of different ages who are dealing with everyday musculoskeletal concerns &mdash; from neck and shoulder tightness associated with desk work to back discomfort related to sitting, activity, or repetitive strain.</p>
@@ -654,14 +655,14 @@ export const blogPosts: BlogPost[] = [
 <p>At Oak &amp; Olive Chiropractic, this is one of the most common reasons new and returning patients call us this time of year — and it's exactly the kind of stubborn, nagging pain that <a href="/services#shockwave">shockwave therapy</a> is built for.</p>
 
 <h2>What Is Shockwave Therapy?</h2>
-<p>Shockwave therapy uses focused acoustic pulses delivered through the skin to stimulate blood flow and accelerate the body's natural healing response in areas of <a href="/services#iastm">chronic tendon or soft tissue irritation</a>. Unlike treatments that simply mask pain, shockwave works by triggering the tissue to repair itself — which is why it's especially effective for injuries that have lingered for weeks or months rather than days.</p>
+<p>Shockwave therapy uses focused acoustic pulses delivered through the skin to stimulate blood flow and accelerate the body's natural healing response in areas of <a href="/services#iastm">chronic tendon or soft tissue irritation</a>. Unlike treatments that simply mask pain, shockwave works by triggering the tissue to repair itself — which is why it's especially effective for injuries that have lingered for weeks or months rather than days. We explain <a href="/blog/shockwave-therapy-chronic-pain-rochester">why tendon pain gets stuck in a chronic state</a> in an earlier post, and <a href="/blog/shockwave-therapy-how-it-works-what-to-expect">what a shockwave session looks like</a> step by step.</p>
 
 <h2>Conditions We Commonly Treat With Shockwave This Time of Year</h2>
 <ul>
 <li><strong><a href="/conditions">Plantar fasciitis</a></strong> — flares up as fall runners and soccer parents log more miles on turf and pavement</li>
-<li><strong><a href="/conditions">Achilles and patellar tendonitis</a></strong> — common in fall athletes ramping up training volume</li>
+<li><strong><a href="/conditions">Achilles and patellar tendonitis</a></strong> — common in fall athletes ramping up training volume, and a good fit for pairing with <a href="/blog/blood-flow-restriction-training-rochester-ny">blood flow restriction training</a></li>
 <li><strong>Golfer's and tennis elbow</strong> — from late-season rounds and racquet sports before the Rochester weather turns</li>
-<li><strong><a href="/conditions">Rotator cuff and shoulder tendinopathy</a></strong> — often aggravated by raking, yard cleanup, and moving furniture back indoors</li>
+<li><strong><a href="/conditions">Rotator cuff and shoulder tendinopathy</a></strong> — often aggravated by <a href="/blog/raking-leaves-back-pain-rochester">raking</a>, yard cleanup, and moving furniture back indoors</li>
 </ul>
 
 <h2>Why Rochester Patients Choose Oak &amp; Olive</h2>
@@ -689,12 +690,12 @@ export const blogPosts: BlogPost[] = [
     imageWidth: 1536,
     imageHeight: 1024,
     content: `
-<p>If you've never seen a chiropractor before, the idea of an "adjustment" can sound a little mysterious — maybe even a little intimidating. At Oak &amp; Olive Chiropractic here in Rochester, one of the most common questions we hear from new patients is simply: what actually happens during a chiropractic adjustment, and is it safe?</p>
+<p>If you've never seen a chiropractor before, the idea of an "adjustment" can sound a little mysterious — maybe even a little intimidating. At Oak &amp; Olive Chiropractic here in Rochester, one of the most common questions we hear from new patients is simply: what actually happens during a chiropractic adjustment, and is it safe? (If you're still deciding whether to come in at all, start with <a href="/blog/signs-you-should-see-a-chiropractor-rochester">five signs you should see a chiropractor</a>.)</p>
 <p>This guide walks through what <a href="/services#cmt">chiropractic manipulation (CMT)</a> is, how it works, and exactly what to expect at your first visit.</p>
 
 <h2>What Is Chiropractic Manipulation (CMT)?</h2>
 <p><a href="/services#cmt">Chiropractic manipulative treatment, or CMT</a>, is a hands-on technique where a chiropractor applies a controlled, precise force to a joint — most often in the spine — to improve mobility and reduce restriction. You may have heard it called an "adjustment," which is the more familiar term for the same thing.</p>
-<p>The goal isn't to "crack your back" for the sake of it. It's to restore normal movement to joints that have become restricted or misaligned, which can happen from everyday posture habits, an old injury, repetitive strain, or simply sitting at a desk for eight hours a day.</p>
+<p>The goal isn't to "crack your back" for the sake of it. It's to restore normal movement to joints that have become restricted or misaligned, which can happen from everyday posture habits, an old injury, repetitive strain, or simply <a href="/blog/desk-job-spine-health-rochester">sitting at a desk for eight hours a day</a>.</p>
 
 <h2>What Does an Adjustment Actually Feel Like?</h2>
 <p>Most patients describe an adjustment as a quick, light pressure followed by a release — often with an audible pop or crack. That sound is simply gas bubbles releasing from the joint fluid, similar to cracking your knuckles. It's not bone grinding on bone, and it's rarely painful.</p>
@@ -721,7 +722,7 @@ export const blogPosts: BlogPost[] = [
 <p>It's not a one-size-fits-all treatment, which is why the exam comes before any hands-on care — we want to know an adjustment is actually the right tool before we use it.</p>
 
 <h2>Is Chiropractic Manipulation Safe?</h2>
-<p>For most people, yes. <a href="/services#cmt">Chiropractic adjustments</a> are a well-studied, widely used form of conservative care. As with any treatment, it's not right for every condition, which is exactly why a proper history and exam come first. If CMT isn't the right fit for you, we'll say so and recommend an approach that is.</p>
+<p>For most people, yes. <a href="/services#cmt">Chiropractic adjustments</a> are a well-studied, widely used form of conservative care. As with any treatment, it's not right for every condition, which is exactly why a proper history and exam come first, including screening for <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">red flags that need medical care instead</a>. If CMT isn't the right fit for you, we'll say so and recommend an approach that is. For disc problems, that's often <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">flexion-distraction</a>, a gentler non-thrust technique.</p>
 
 <h2>Frequently Asked Questions</h2>
 <h3>Does a chiropractic adjustment hurt?</h3>
@@ -838,7 +839,7 @@ export const blogPosts: BlogPost[] = [
 <p>After procedures like ACL reconstruction, meniscus repair, knee replacement, or shoulder surgery, muscles weaken quickly while the joint is protected. BFRT lets you start rebuilding strength early without overloading the repair. Research shows it can reduce the muscle loss that happens after surgery and immobilization.</p>
 
 <h3>Tendon pain</h3>
-<p>Conditions like patellar tendinopathy (jumper's knee), <a href="/blog/shockwave-therapy-chronic-pain-rochester">Achilles tendinopathy</a>, and lateral elbow pain (tennis elbow) need loading to heal, but heavy loading often flares them. BFRT gives a strong training stimulus at loads the tendon can handle. For stubborn tendon problems, it's often paired with <a href="/services#shockwave">shockwave therapy</a>.</p>
+<p>Conditions like patellar tendinopathy (jumper's knee), <a href="/blog/shockwave-therapy-chronic-pain-rochester">Achilles tendinopathy</a>, and lateral elbow pain (tennis elbow) need loading to heal, but heavy loading often flares them. BFRT gives a strong training stimulus at loads the tendon can handle. For stubborn tendon problems, it's often paired with <a href="/services#shockwave">shockwave therapy</a> (here's <a href="/blog/shockwave-therapy-how-it-works-what-to-expect">what a shockwave session involves</a>).</p>
 
 <h3>Knee arthritis and joint pain</h3>
 <p>For people with knee osteoarthritis, strong quadriceps are one of the best protections for the joint. BFRT builds that strength without the joint compression that comes with heavy squats or leg presses. See our page on <a href="/conditions/hip-knee-pain">hip and knee pain</a> for more.</p>
@@ -873,7 +874,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Exercise:</strong> A common protocol is 4 sets of 30, 15, 15, and 15 reps with 30–60 seconds of rest between sets, keeping the cuff inflated. A single exercise usually takes about 5–8 minutes.</li>
 <li><strong>Progression:</strong> As you get stronger, we adjust exercises, loads, and your overall plan.</li>
 </ol>
-<p>BFRT often works best as part of a complete plan, combined with <a href="/services#cmt">chiropractic adjustments</a>, <a href="/services#iastm">soft tissue work</a>, and <a href="/services#exercise">personalized exercise programming</a> to address the full picture of your pain or injury.</p>
+<p>BFRT often works best as part of a complete plan, combined with <a href="/services#cmt">chiropractic adjustments</a>, <a href="/services#iastm">soft tissue work</a>, and <a href="/services#exercise">personalized exercise programming</a> to address the full picture of your pain or injury. We cover how we build those plans in our post on <a href="/blog/chiropractic-nutrition-coaching-rochester-ny">exercise and nutrition programming</a>.</p>
 
 <h2>Frequently Asked Questions</h2>
 <h3>Does BFRT hurt?</h3>
