@@ -494,7 +494,7 @@ export const blogPosts: BlogPost[] = [
 <p>We don't believe in one-size-fits-all care. After a thorough exam, your treatment plan might include:</p>
 <ul>
 <li><a href="/services#cmt">Chiropractic manipulative therapy (CMT)</a> to restore proper motion to the joints of the spine and pelvis</li>
-<li><a href="/services#flexion-distraction">Flexion distraction</a>, a gentle, low-force technique especially helpful for disc-related low back pain</li>
+<li><a href="/services#flexion-distraction">Flexion distraction</a>, a gentle, low-force technique especially helpful for disc-related low back pain (here's <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">how flexion-distraction works as hands-on spinal decompression</a>)</li>
 <li><a href="/services#iastm">Instrument-assisted soft tissue mobilization (IASTM)</a> to address tight, restricted muscles and fascia</li>
 <li><a href="/services#exercise">Targeted exercise programming</a> to build the strength and stability that keeps low back pain from coming back</li>
 <li><a href="/services#nerve-flossing">Nerve flossing</a> techniques when nerve irritation is contributing to pain that radiates into the hip or leg</li>
@@ -782,7 +782,7 @@ export const blogPosts: BlogPost[] = [
 <li>You have <a href="/conditions/sciatica-nerve-pain">sciatica-type symptoms</a> (pain, tingling, or numbness running down the leg) without progressive weakness or loss of bladder/bowel control</li>
 <li>Your pain is limiting your ability to work, exercise, sleep, or enjoy daily activities, and you'd like a hands-on, non-surgical, drug-free approach</li>
 </ul>
-<p>At <a href="/blog/chiropractic-adjustment-rochester-ny">your first visit</a>, a thorough history and exam (including orthopedic and neurological testing) helps confirm that chiropractic care is appropriate and rules out red flags before any treatment begins. From there, care may include <a href="/services#cmt">spinal adjustments</a>, <a href="/services#iastm">soft tissue work</a>, <a href="/services#exercise">targeted exercises</a>, and guidance on posture and movement to address both the pain and what's causing it. If a disc is involved, <a href="/services#flexion-distraction">flexion distraction</a> is often part of the plan. You can also read more about <a href="/blog/low-back-pain-relief-rochester-ny">how we approach low back pain at our Lyell Ave office</a>.</p>
+<p>At <a href="/blog/chiropractic-adjustment-rochester-ny">your first visit</a>, a thorough history and exam (including orthopedic and neurological testing) helps confirm that chiropractic care is appropriate and rules out red flags before any treatment begins. From there, care may include <a href="/services#cmt">spinal adjustments</a>, <a href="/services#iastm">soft tissue work</a>, <a href="/services#exercise">targeted exercises</a>, and guidance on posture and movement to address both the pain and what's causing it. If a disc is involved, <a href="/services#flexion-distraction">flexion distraction</a> is often part of the plan. Our post on <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">spinal decompression without the machine</a> explains how it treats herniated discs. You can also read more about <a href="/blog/low-back-pain-relief-rochester-ny">how we approach low back pain at our Lyell Ave office</a>.</p>
 
 <h2>The Bottom Line</h2>
 <p>Low back pain is common, and most of the time it's a mechanical problem that responds well to conservative care. Knowing the difference between "this needs a chiropractor" and "this needs an ER" can save you time, worry, and, in rare cases, prevent a serious problem from being missed.</p>
@@ -932,7 +932,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Non-Surgical Relief: What Actually Helps</h2>
 <p>The encouraging news is that the large majority of sciatica cases improve without surgery. At <a href="/about">Oak &amp; Olive Chiropractic</a>, two of the techniques we rely on most for sciatica are <a href="/services#flexion-distraction">flexion-distraction</a> and <a href="/services#nerve-flossing">nerve flossing</a>.</p>
-<p><strong>Flexion-distraction therapy.</strong> This is a gentle, specific technique performed on a specialized table that allows the lower spine to flex and gently stretch in a controlled, rhythmic motion. For disc-related sciatica in particular, flexion-distraction helps take pressure off the disc and the irritated nerve root, creating more space and reducing the compression that's causing your symptoms. It's low-force, comfortable for most patients, and one of the most well-researched chiropractic techniques for <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">disc-related low back and leg pain</a>.</p>
+<p><strong>Flexion-distraction therapy.</strong> This is a gentle, specific technique performed on a specialized table that allows the lower spine to flex and gently stretch in a controlled, rhythmic motion. For disc-related sciatica in particular, flexion-distraction helps take pressure off the disc and the irritated nerve root, creating more space and reducing the compression that's causing your symptoms. It's low-force, comfortable for most patients, and one of the most well-researched chiropractic techniques for <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">disc-related low back and leg pain</a>. For a deeper look, see <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">how flexion-distraction treats herniated discs</a> and how it compares to decompression machines.</p>
 <p><strong>Nerve flossing (neural gliding).</strong> Nerves are meant to glide smoothly through the surrounding muscle and tissue as you move. When a nerve gets irritated, it can become "stuck" or adhered to nearby tissue, which increases sensitivity and pain. Nerve flossing uses specific, gentle movement patterns — often combining ankle, knee, and neck positions — to help the sciatic nerve glide more freely again. We teach patients exercises they can do at home between visits, which often makes a noticeable difference in how quickly symptoms calm down.</p>
 <p>Alongside these, care may also include <a href="/services#iastm">soft tissue work</a>, targeted <a href="/services#exercise">strengthening and mobility exercises</a>, and practical guidance on posture, lifting mechanics, and daily habits — especially useful if your job has you sitting for long stretches or if Rochester's icy sidewalks have you moving more cautiously (and more stiffly) than usual.</p>
 
@@ -1674,7 +1674,7 @@ export const blogPosts: BlogPost[] = [
 <p>Seek emergency care right away if you have loss of bladder or bowel control, numbness in the groin or inner thighs, or weakness in your legs that's getting worse. Our guide to <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">low back pain causes and red flags</a> covers these warning signs in more detail.</p>
 
 <h2>How Chiropractic Care Can Help</h2>
-<p>For most shoveling-related <a href="/conditions/lower-back-pain">lower back pain</a>, conservative care works well. At Oak &amp; Olive, we start with a thorough history and exam to figure out what's actually irritated. Depending on what we find, care may include <a href="/services#cmt">chiropractic adjustments</a> to restore joint motion, <a href="/services#flexion-distraction">flexion-distraction</a> for disc-related pain, <a href="/services#iastm">soft tissue work</a> for strained muscles, and <a href="/services#exercise">targeted exercises</a> so you're stronger when the next storm hits. With Dr. Fred SanFilipo, a board-certified chiropractic orthopedist, now on our team, we can also provide a detailed orthopedic evaluation when a case calls for it. If you've never had an adjustment, here's <a href="/blog/chiropractic-adjustment-rochester-ny">what to expect from your first one</a>.</p>
+<p>For most shoveling-related <a href="/conditions/lower-back-pain">lower back pain</a>, conservative care works well. At Oak &amp; Olive, we start with a thorough history and exam to figure out what's actually irritated. Depending on what we find, care may include <a href="/services#cmt">chiropractic adjustments</a> to restore joint motion, <a href="/blog/spinal-decompression-flexion-distraction-rochester-ny">flexion-distraction</a> for disc-related pain, <a href="/services#iastm">soft tissue work</a> for strained muscles, and <a href="/services#exercise">targeted exercises</a> so you're stronger when the next storm hits. With Dr. Fred SanFilipo, a board-certified chiropractic orthopedist, now on our team, we can also provide a detailed orthopedic evaluation when a case calls for it. If you've never had an adjustment, here's <a href="/blog/chiropractic-adjustment-rochester-ny">what to expect from your first one</a>.</p>
 
 <h2>Back Pain From Shoveling Snow in Rochester? We Can Help</h2>
 <p>Lake-effect season is a long one, and you've got a lot of driveway between now and spring. Warm up, push instead of lifting, keep the load close, pivot your feet instead of twisting, and clear the snow in smaller rounds. And if your back is already telling you it's had enough, don't wait for it to get worse.</p>
@@ -1682,6 +1682,80 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Hurt your back shoveling snow? <a href="/contact">Schedule a visit with Oak &amp; Olive Chiropractic</a> or call (585) 429-5100.</strong></p>
 
 <p><em>This article is for educational purposes and isn't a substitute for personalized medical advice. If you have a heart condition or other health concerns, talk with your doctor before shoveling. If you experience chest pain, shortness of breath, loss of bladder/bowel control, or progressive leg weakness, seek emergency care immediately.</em></p>
+    `.trim(),
+  },
+  {
+    slug: 'spinal-decompression-flexion-distraction-rochester-ny',
+    title: 'Spinal Decompression Without the Machine: How Flexion-Distraction Treats Herniated Discs',
+    excerpt:
+      "Looking for spinal decompression in Rochester, NY? Here's how hands-on, Cox-style flexion-distraction takes pressure off a herniated disc and irritated nerve, how it compares to motorized decompression machines, and what treatment actually looks like at Oak & Olive Chiropractic.",
+    date: '2026-12-10',
+    dateModified: '2026-12-10',
+    author: 'Dr. Alex',
+    category: 'Treatment Spotlight',
+    readTime: '8 min read',
+    tags: ['spinal decompression Rochester NY', 'herniated disc chiropractor', 'flexion distraction', 'Cox method', 'decompression machines', 'bulging disc', 'sciatica', 'Rochester NY'],
+    content: `
+<p>If you've been searching for <strong>spinal decompression in Rochester, NY</strong>, you've probably seen ads for big motorized decompression tables, often with a package price and a long list of promises. What a lot of people don't realize is that the goal of those machines (taking pressure off a <a href="/conditions/disc-herniation">herniated or bulging disc</a> and the nerve it's irritating) can also be reached with a hands-on technique chiropractors have used and studied for decades: <strong>flexion-distraction</strong>.</p>
+<p>At <a href="/about">Oak &amp; Olive Chiropractic</a> on Lyell Ave, flexion-distraction is one of the main tools we use for disc-related low back pain and <a href="/blog/sciatica-symptoms-causes-non-surgical-relief">sciatica</a>. Here's how it works, how it compares to machine-based decompression, and what to expect if you're dealing with a herniated disc.</p>
+
+<h2>First, What's Actually Going On With a Herniated Disc?</h2>
+<p>Between each vertebra in your spine sits a disc: a tough outer ring with a softer, gel-like center. Discs act as shock absorbers and spacers. When the outer ring weakens or tears, the inner material can bulge or push out (herniate). That isn't always painful on its own. It becomes a problem when the disc itself gets inflamed, or when the herniation crowds a nearby nerve root.</p>
+<p>That's why a disc problem in your low back can show up as pain, tingling, or numbness down your leg. Common signs include:</p>
+<ul>
+<li>Low back pain that's worse with sitting, bending, coughing, or sneezing</li>
+<li>Pain that shoots into the buttock, back of the thigh, or down to the foot</li>
+<li>Numbness, tingling, or a "pins and needles" feeling in the leg</li>
+<li>Stiffness first thing in the morning or after a long drive</li>
+</ul>
+<p>The encouraging part is that most disc herniations improve with conservative care, and research shows that many herniations actually shrink on their own over time. The goal of treatment is to calm things down sooner, keep you moving, and lower the chance it flares up again.</p>
+
+<h2>What Does "Spinal Decompression" Actually Mean?</h2>
+<p>"Spinal decompression" is a broad term for gently separating the vertebrae to reduce pressure on the discs and the nerves exiting the spine. The idea is simple: create a little more space, lower the pressure inside the disc, and give an irritated nerve some breathing room.</p>
+<p>There are two main ways to do it:</p>
+<ul>
+<li><strong>Machine-based (motorized) decompression.</strong> You're strapped into a harness on a computerized table that pulls along the length of your spine in programmed cycles.</li>
+<li><strong>Hands-on decompression with flexion-distraction.</strong> A chiropractor uses a specialized table with a moving section and controls the motion by hand, feeling how your spine responds and adjusting in real time.</li>
+</ul>
+
+<h2>How Flexion-Distraction Works</h2>
+<p>Flexion-distraction is a gentle, non-thrust technique performed on a table whose lower section can drop and move. You lie face down. The chiropractor places a hand on the specific vertebra above the problem disc while slowly flexing the lower half of the table downward, creating a gentle, rhythmic stretch at that exact level. It feels a lot like a slow, controlled stretch, not a "crack."</p>
+<p>The best-known system for this is the Cox method (Cox&reg; Technic), developed by chiropractor Dr. James Cox, which helped popularize the approach and has been the subject of much of the research behind it. We use a Cox-style flexion-distraction approach, and here's what it's designed to do:</p>
+<ul>
+<li><strong>Lower pressure inside the disc,</strong> which may help reduce the bulge pressing on a nerve</li>
+<li><strong>Open the space where the nerve exits the spine</strong> (the foramen), easing nerve irritation</li>
+<li><strong>Restore motion</strong> to stiff spinal joints without twisting or high-velocity thrusts</li>
+<li><strong>Move fluid and nutrients</strong> through the disc, which doesn't have much blood supply of its own</li>
+</ul>
+<p>Because it's low-force, flexion-distraction is often a good fit for patients who are in too much pain for a traditional adjustment, people who simply don't like being "cracked," and older patients with degenerative discs or <a href="/conditions/lower-back-pain">lumbar stenosis</a>. If you're curious how it compares to a standard adjustment, our post on <a href="/blog/chiropractic-adjustment-rochester-ny">what to expect from a chiropractic adjustment</a> covers that side of things.</p>
+
+<h2>Flexion-Distraction vs. Decompression Machines</h2>
+<p>Both approaches share the same basic goal, and both can help the right patient. The differences come down to control, cost, and flexibility.</p>
+<p><strong>Precision.</strong> A machine pulls on your whole lumbar spine based on a program. With flexion-distraction, your chiropractor's hand is on the specific segment that's involved, so the stretch is focused where you need it and can be changed if a different level is the problem.</p>
+<p><strong>Real-time feedback.</strong> Pain from a disc can change minute to minute. Hands-on care lets us adjust the amount of stretch, the angle, and the number of repetitions based on how your leg symptoms respond during the session. If your leg pain starts getting worse instead of better (a sign we're going the wrong direction), we stop and change course right away.</p>
+<p><strong>It's part of a whole visit.</strong> Flexion-distraction usually takes 10 to 20 minutes and fits naturally alongside <a href="/services#cmt">adjustments</a> to nearby joints, <a href="/services#iastm">soft tissue work</a> for guarded muscles, <a href="/services#nerve-flossing">nerve flossing</a>, and <a href="/services#exercise">home exercises</a>. That combination matters more than any one table.</p>
+<p><strong>Cost and coverage.</strong> Motorized decompression is often sold as a cash-only package of 20 or more sessions. Flexion-distraction is a standard chiropractic procedure, so it's typically part of a regular visit. Check our <a href="/insurance">insurance page</a> to see the plans we accept.</p>
+<p>In fairness, the research on motorized decompression machines is still limited and mixed, while flexion-distraction has a longer track record in chiropractic research for low back pain and disc-related leg pain. Neither is a miracle cure. The best results come from a correct diagnosis and a plan that includes getting you stronger.</p>
+
+<h2>What a Treatment Plan Looks Like</h2>
+<p>Every plan starts with a thorough history and exam, including orthopedic and neurological testing, to confirm where the pain is coming from and rule out anything that needs a different kind of care. We don't take x-rays in our office, and most people with back pain don't need imaging to start conservative care. If your exam suggests an MRI or other imaging is warranted, we'll tell you and help coordinate it. With Dr. Fred SanFilipo, a board-certified chiropractic orthopedist, on our team, we can also provide a detailed orthopedic evaluation for more complicated disc cases.</p>
+<p>From there, a typical course for a disc herniation looks like this:</p>
+<ul>
+<li><strong>Calm it down (first 1 to 3 weeks).</strong> More frequent visits with flexion-distraction to reduce pain and leg symptoms, plus guidance on positions that ease pressure on the disc.</li>
+<li><strong>Restore motion (next few weeks).</strong> As symptoms move out of the leg and back toward the spine (a good sign we call "centralization"), we add mobility work, nerve flossing, and gentle adjustments where appropriate.</li>
+<li><strong>Build resilience.</strong> Core, hip, and leg strengthening so your back can handle sitting, lifting, and the rest of life again, with visits tapering off as you improve.</li>
+</ul>
+<p>Small daily habits matter too. Breaking up long stretches of sitting, setting up your workstation well (our <a href="/blog/desk-job-spine-health-rochester">desk job spine health guide</a> has tips), and lifting with your hips and legs all reduce strain on a healing disc.</p>
+
+<h2>When a Herniated Disc Needs More Than Conservative Care</h2>
+<p>Seek emergency care right away if you have loss of bladder or bowel control, numbness in the groin or inner thighs, or leg weakness that's getting worse. These can signal cauda equina syndrome, which needs immediate medical attention. Our guide to <a href="/blog/low-back-pain-causes-red-flags-rochester-ny">low back pain causes and red flags</a> explains these warning signs in more detail. If you're not improving with a good trial of conservative care, we'll talk honestly about next steps, including a referral to a spine specialist.</p>
+
+<h2>Spinal Decompression in Rochester, NY Without the Machine</h2>
+<p>If a herniated or bulging disc has you dreading every car ride, chair, and sneeze, you don't necessarily need a pricey machine package to get decompression. Hands-on, Cox-style flexion-distraction, combined with the right exercises and a clear plan, helps a lot of our patients get back to work, the gym, and a full night's sleep. You can learn more about our <a href="/services#flexion-distraction">flexion-distraction and spinal decompression services</a> or read about <a href="/blog/low-back-pain-relief-rochester-ny">how we approach low back pain</a>.</p>
+<p>New patients are always welcome, and no referral is needed. We're at 2316 Lyell Ave, Suite 2, convenient to Greece, Gates, Chili, and the west side of Rochester. Have questions about your first visit? Check our <a href="/faq">FAQ</a>.</p>
+<p><strong>Dealing with a herniated disc or sciatica? <a href="/contact">Schedule a visit with Oak &amp; Olive Chiropractic</a> or call (585) 429-5100.</strong></p>
+
+<p><em>This article is for educational purposes and isn't a substitute for personalized medical advice. Cox&reg; Technic is a registered trademark of its owner; Oak &amp; Olive Chiropractic is not affiliated with it. If you experience loss of bladder/bowel control, numbness in the groin, or progressive leg weakness, seek emergency care immediately.</em></p>
     `.trim(),
   },
 ]

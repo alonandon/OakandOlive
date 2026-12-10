@@ -105,6 +105,7 @@ export const conditions: Condition[] = [
       },
     ],
     relatedPosts: [
+      'spinal-decompression-flexion-distraction-rochester-ny',
       'low-back-pain-relief-rochester-ny',
       'low-back-pain-causes-red-flags-rochester-ny',
       'raking-leaves-back-pain-rochester',
@@ -212,7 +213,7 @@ export const conditions: Condition[] = [
           'It varies. Some cases settle in a few weeks, while others take longer. Tracking changes in leg symptoms helps us measure progress — pain moving out of the leg and back toward the spine is usually a good sign.',
       },
     ],
-    relatedPosts: ['sciatica-symptoms-causes-non-surgical-relief', 'low-back-pain-causes-red-flags-rochester-ny'],
+    relatedPosts: ['spinal-decompression-flexion-distraction-rochester-ny', 'sciatica-symptoms-causes-non-surgical-relief', 'low-back-pain-causes-red-flags-rochester-ny'],
   },
   {
     slug: 'headaches-migraines',
@@ -412,7 +413,7 @@ export const conditions: Condition[] = [
           'Many disc herniations shrink and become less painful over time. Treatment aims to reduce pain sooner, help you stay active, and lower the chance of recurrence.',
       },
     ],
-    relatedPosts: ['sciatica-symptoms-causes-non-surgical-relief', 'low-back-pain-causes-red-flags-rochester-ny'],
+    relatedPosts: ['spinal-decompression-flexion-distraction-rochester-ny', 'sciatica-symptoms-causes-non-surgical-relief', 'low-back-pain-causes-red-flags-rochester-ny'],
   },
   {
     slug: 'shoulder-pain',
