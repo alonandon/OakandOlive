@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { buildMetadata, siteConfig } from '@/lib/seo'
 import { breadcrumbSchema, faqSchema } from '@/lib/schema'
-import { conditions, getCondition, serviceLabels } from '@/lib/conditions'
+import { conditions, conditionNameLower, getCondition, serviceLabels } from '@/lib/conditions'
 import { getBlogPost } from '@/lib/blog'
 
 interface Props {
@@ -110,7 +110,7 @@ export default function ConditionPage({ params }: Props) {
                 ))}
               </ul>
 
-              <h2>How we treat {condition.name.toLowerCase()} at Oak &amp; Olive</h2>
+              <h2>How we treat {conditionNameLower(condition)} at Oak &amp; Olive</h2>
               {condition.approach.map((p) => (
                 <p key={p}>{p}</p>
               ))}

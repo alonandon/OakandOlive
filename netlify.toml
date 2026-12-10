@@ -71,3 +71,12 @@
   to = "https://oakolivehealth.com/:splat"
   status = 301
   force = true
+
+# The combined Hip & Knee condition page was split into separate pages
+# (Dec 2026). Knee had more Search Console impressions, so the old URL
+# points there.
+[[redirects]]
+  from = "/conditions/hip-knee-pain"
+  to = "/conditions/knee-pain"
+  status = 301
+  force = true

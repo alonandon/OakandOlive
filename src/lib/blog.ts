@@ -842,7 +842,7 @@ export const blogPosts: BlogPost[] = [
 <p>Conditions like patellar tendinopathy (jumper's knee), <a href="/blog/shockwave-therapy-chronic-pain-rochester">Achilles tendinopathy</a>, and lateral elbow pain (tennis elbow) need loading to heal, but heavy loading often flares them. BFRT gives a strong training stimulus at loads the tendon can handle. For stubborn tendon problems, it's often paired with <a href="/services#shockwave">shockwave therapy</a> (here's <a href="/blog/shockwave-therapy-how-it-works-what-to-expect">what a shockwave session involves</a>).</p>
 
 <h3>Knee arthritis and joint pain</h3>
-<p>For people with knee osteoarthritis, strong quadriceps are one of the best protections for the joint. BFRT builds that strength without the joint compression that comes with heavy squats or leg presses. See our page on <a href="/conditions/hip-knee-pain">hip and knee pain</a> for more.</p>
+<p>For people with knee osteoarthritis, strong quadriceps are one of the best protections for the joint. BFRT builds that strength without the joint compression that comes with heavy squats or leg presses. See our pages on <a href="/conditions/knee-pain">knee pain</a> and <a href="/conditions/arthritis-joint-pain">arthritis and joint pain</a> for more.</p>
 
 <h3>Older adults</h3>
 <p>Muscle loss with age (sarcopenia) affects balance, mobility, and independence. For older adults who can't or don't want to lift heavy, BFRT offers a joint-friendly way to maintain and build muscle.</p>
@@ -884,7 +884,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Can I do BFRT on my own?</h3>
 <p>We recommend starting under supervision so your pressure is set correctly and you're screened for safety. We can then guide you on next steps.</p>
 <h3>Is BFRT only for athletes?</h3>
-<p>No. Some of the patients who benefit most are older adults, people recovering from surgery, and <a href="/conditions/hip-knee-pain">people with arthritis</a>.</p>
+<p>No. Some of the patients who benefit most are older adults, people recovering from surgery, and <a href="/conditions/arthritis-joint-pain">people with arthritis</a>.</p>
 
 <h2>Rebuild Your Strength in Rochester</h2>
 <p>If injury, surgery, or joint pain has kept you from training the way you want, Blood Flow Restriction Training may be the bridge you need. Oak &amp; Olive Chiropractic is located at <a href="/contact">2316 Lyell Ave, Suite 2, Rochester, NY</a>, serving Rochester, Gates, Greece, and the surrounding communities.</p>

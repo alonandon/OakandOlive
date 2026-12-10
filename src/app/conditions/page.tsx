@@ -1,12 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildMetadata } from '@/lib/seo'
-import { conditions, serviceLabels } from '@/lib/conditions'
+import { conditions, conditionNameLower, serviceLabels } from '@/lib/conditions'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Conditions We Treat in Rochester, NY',
   description:
-    'Oak & Olive Chiropractic treats back pain, neck pain, sciatica, headaches, disc herniation, sports injuries, shoulder, hip, knee, and heel pain in Rochester, NY.',
+    'Oak & Olive Chiropractic in Rochester, NY treats back and neck pain, sciatica, stenosis, arthritis, shoulder, hip, and knee pain, TMJ, vertigo, and pregnancy back pain.',
   path: '/conditions',
 })
 
@@ -46,7 +46,7 @@ export default function ConditionsPage() {
                       href={`/conditions/${condition.slug}`}
                       className="inline-block mt-3 font-sans text-sm font-semibold text-olive-700 hover:text-olive-900 transition-colors"
                     >
-                      Learn about {condition.name.toLowerCase()} treatment &rarr;
+                      Learn about {conditionNameLower(condition)} treatment &rarr;
                     </Link>
                     {condition.services.length > 0 && (
                       <div className="flex flex-wrap gap-2 mt-4">

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildMetadata, siteConfig } from '@/lib/seo'
 import { breadcrumbSchema } from '@/lib/schema'
+import { conditions } from '@/lib/conditions'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Chiropractic Treatments',
@@ -28,7 +29,7 @@ const services = [
     format: 'In-person at our Rochester, NY location',
     duration: 'Included in every visit',
     color: 'olive',
-    relatedConditions: ['lower-back-pain', 'neck-pain-stiffness', 'headaches-migraines'],
+    relatedConditions: ['lower-back-pain', 'neck-pain-stiffness', 'headaches-migraines', 'prenatal-pregnancy-back-pain', 'vertigo-dizziness'],
   },
   {
     id: 'flexion-distraction',
@@ -46,7 +47,7 @@ const services = [
     format: 'In-person at our Rochester, NY location',
     duration: '10–20 minutes (often combined with CMT)',
     color: 'sage',
-    relatedConditions: ['disc-herniation', 'sciatica-nerve-pain', 'lower-back-pain'],
+    relatedConditions: ['disc-herniation', 'sciatica-nerve-pain', 'spinal-stenosis', 'lower-back-pain', 'arthritis-joint-pain'],
   },
   {
     id: 'iastm',
@@ -64,7 +65,7 @@ const services = [
     format: 'In-person at our Rochester, NY location',
     duration: '10–15 minutes per region (typically combined with your visit)',
     color: 'olive',
-    relatedConditions: ['shoulder-pain', 'sports-athletic-injuries', 'plantar-fasciitis'],
+    relatedConditions: ['shoulder-pain', 'knee-pain', 'hip-pain', 'tmj-jaw-pain', 'sports-athletic-injuries', 'plantar-fasciitis'],
   },
   {
     id: 'shockwave',
@@ -82,7 +83,7 @@ const services = [
     format: 'In-person at our Rochester, NY location',
     duration: '10–15 minutes per area',
     color: 'sage',
-    relatedConditions: ['plantar-fasciitis', 'shoulder-pain', 'sports-athletic-injuries'],
+    relatedConditions: ['plantar-fasciitis', 'shoulder-pain', 'knee-pain', 'hip-pain', 'sports-athletic-injuries'],
   },
   {
     id: 'bfrt',
@@ -100,7 +101,7 @@ const services = [
     format: 'In-person at our Rochester, NY location',
     duration: '20–30 minutes (often combined with your chiropractic visit)',
     color: 'olive',
-    relatedConditions: ['hip-knee-pain', 'sports-athletic-injuries'],
+    relatedConditions: ['knee-pain', 'hip-pain', 'arthritis-joint-pain', 'sports-athletic-injuries'],
   },
   {
     id: 'cupping',
@@ -135,7 +136,7 @@ const services = [
     format: 'In-person at our Rochester, NY location (with home exercise instruction)',
     duration: '10–15 minutes (combined with your chiropractic visit)',
     color: 'olive',
-    relatedConditions: ['sciatica-nerve-pain'],
+    relatedConditions: ['sciatica-nerve-pain', 'spinal-stenosis'],
   },
   {
     id: 'nutrition',
@@ -153,7 +154,7 @@ const services = [
     format: 'In-person or integrated into your chiropractic visit',
     duration: 'Woven into your ongoing care plan',
     color: 'sage',
-    relatedConditions: [],
+    relatedConditions: ['arthritis-joint-pain'],
   },
   {
     id: 'exercise',
@@ -173,22 +174,11 @@ const services = [
     format: 'In-person instruction with take-home programming',
     duration: 'Integrated into your care plan',
     color: 'olive',
-    relatedConditions: ['lower-back-pain', 'hip-knee-pain', 'sports-athletic-injuries'],
+    relatedConditions: ['lower-back-pain', 'knee-pain', 'hip-pain', 'arthritis-joint-pain', 'spinal-stenosis', 'sports-athletic-injuries'],
   },
 ]
 
-const conditionLabels: Record<string, string> = {
-  'lower-back-pain': 'Lower Back Pain',
-  'neck-pain-stiffness': 'Neck Pain & Stiffness',
-  'sciatica-nerve-pain': 'Sciatica & Nerve Pain',
-  'headaches-migraines': 'Headaches & Migraines',
-  'sports-athletic-injuries': 'Sports & Athletic Injuries',
-  'auto-accident-whiplash': 'Auto Accident / Whiplash',
-  'disc-herniation': 'Disc Herniation',
-  'shoulder-pain': 'Shoulder Pain',
-  'hip-knee-pain': 'Hip & Knee Pain',
-  'plantar-fasciitis': 'Plantar Fasciitis',
-}
+const conditionLabels: Record<string, string> = Object.fromEntries(conditions.map((c) => [c.slug, c.name]))
 
 export default function ServicesPage() {
   const schema = breadcrumbSchema([

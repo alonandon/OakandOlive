@@ -4,6 +4,7 @@ import Image from 'next/image'
 import LazyShapoWidget from '@/components/LazyShapoWidget'
 import { siteConfig } from '@/lib/seo'
 import { getRecentPosts, formatDate } from '@/lib/blog'
+import { conditions } from '@/lib/conditions'
 
 
 const HOME_TITLE = 'Chiropractor Rochester & Greece NY | Oak & Olive Chiropractic'
@@ -236,26 +237,16 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            {[
-              'Lower Back Pain',
-              'Neck Pain & Stiffness',
-              'Sciatica & Nerve Pain',
-              'Headaches & Migraines',
-              'Sports & Athletic Injuries',
-              'Auto Accident / Whiplash',
-              'Disc Herniation',
-              'Shoulder Pain',
-              'Hip & Knee Pain',
-              'Plantar Fasciitis',
-            ].map((condition) => (
-              <div
-                key={condition}
-                className="flex items-center gap-3 bg-cream-50 border border-cream-200 rounded-xl px-5 py-4"
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {conditions.map((condition) => (
+              <Link
+                key={condition.slug}
+                href={`/conditions/${condition.slug}`}
+                className="flex items-center gap-3 bg-cream-50 border border-cream-200 hover:border-olive-300 hover:bg-cream-100 rounded-xl px-5 py-4 transition-colors"
               >
                 <span className="flex-shrink-0 w-2 h-2 rounded-full bg-olive-500" />
-                <span className="font-sans text-sm font-medium text-bark">{condition}</span>
-              </div>
+                <span className="font-sans text-sm font-medium text-bark">{condition.name}</span>
+              </Link>
             ))}
           </div>
 
