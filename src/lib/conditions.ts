@@ -15,7 +15,7 @@ export interface Condition {
   name: string
   /** Short blurb used on the /conditions index card. */
   summary: string
-  /** <title> text (brand is appended automatically). Keep under ~45 chars. */
+  /** <title> text (' | Oak & Olive' is appended automatically). Keep under ~47 chars. */
   metaTitle: string
   /** Meta description, ~150–160 characters. */
   metaDescription: string
@@ -58,9 +58,9 @@ export const conditions: Condition[] = [
     name: 'Lower Back Pain',
     summary:
       'One of the most common reasons patients seek chiropractic care. We identify the root cause — whether muscular, disc-related, or structural — and build a plan to get you moving pain-free.',
-    metaTitle: 'Lower Back Pain Relief in Rochester, NY',
+    metaTitle: 'Back Pain Relief Chiropractor in Rochester, NY',
     metaDescription:
-      'Lower back pain treatment in Rochester, NY. Adjustments, flexion distraction, soft-tissue work, and rehab exercise to relieve pain and keep it from coming back.',
+      'Back pain relief in Rochester, NY on Lyell Ave. Adjustments, flexion distraction, soft-tissue work, and rehab to ease pain and keep it from coming back.',
     heading: 'Lower Back Pain Relief in Rochester, NY',
     intro: [
       'Most adults deal with lower back pain at some point, and for many people it keeps coming back. It might start with lifting, raking leaves, a long drive, or nothing obvious at all.',
@@ -118,9 +118,9 @@ export const conditions: Condition[] = [
     name: 'Neck Pain & Stiffness',
     summary:
       'Tension, poor posture, and injury can all create neck pain that radiates into the shoulders and arms. Targeted adjustments and soft-tissue work restore mobility and relieve discomfort.',
-    metaTitle: 'Neck Pain Treatment in Rochester, NY',
+    metaTitle: 'Neck Pain Relief Chiropractor in Rochester, NY',
     metaDescription:
-      'Neck pain and stiffness treatment in Rochester, NY. Chiropractic adjustments, IASTM, cupping, and posture-focused exercise for desk workers, drivers, and athletes.',
+      'Neck pain relief in Rochester, NY. Adjustments, IASTM, cupping, and posture exercise for stiff necks from desk work, driving, or sports. Near Greece.',
     heading: 'Neck Pain & Stiffness Treatment in Rochester, NY',
     intro: [
       'Neck pain can make it hard to turn your head, sleep, drive, or focus at work. It often comes with tight shoulders, headaches, or pain that travels toward the shoulder blade or arm.',
@@ -174,9 +174,9 @@ export const conditions: Condition[] = [
     name: 'Sciatica & Nerve Pain',
     summary:
       'Sciatic pain that shoots down the leg can be debilitating. We address the underlying nerve irritation with spinal decompression, adjustments, and nerve mobilization techniques.',
-    metaTitle: 'Sciatica Treatment in Rochester, NY',
+    metaTitle: 'Sciatica Treatment & Relief in Rochester, NY',
     metaDescription:
-      'Non-surgical sciatica treatment in Rochester, NY. Flexion distraction, nerve flossing, and targeted rehab to calm leg pain, numbness, and tingling.',
+      'Non-surgical sciatica treatment in Rochester, NY. Flexion distraction, nerve flossing, and targeted rehab to calm leg pain, numbness, and tingling. Book online.',
     heading: 'Sciatica & Nerve Pain Treatment in Rochester, NY',
     intro: [
       'Sciatica is pain, numbness, or tingling that travels from the low back or buttock down the leg. It is a symptom rather than a diagnosis: something is irritating the nerve roots that form the sciatic nerve.',
@@ -220,9 +220,9 @@ export const conditions: Condition[] = [
     name: 'Headaches & Migraines',
     summary:
       'Many headaches are linked to tension in the neck and upper back. Chiropractic care and soft-tissue work can help reduce how often they happen and how intense they are.',
-    metaTitle: 'Headache Relief Chiropractor in Rochester, NY',
+    metaTitle: 'Headache & Migraine Chiropractor, Rochester NY',
     metaDescription:
-      'Chiropractic care for tension and neck-related headaches in Rochester, NY. Adjustments, soft-tissue work, and posture changes to reduce headache frequency.',
+      'Neck-related headache and migraine care in Rochester, NY. Adjustments, soft-tissue work, and posture changes to cut headache frequency. Oak & Olive, Lyell Ave.',
     heading: 'Headache & Migraine Care in Rochester, NY',
     intro: [
       'Headaches that start at the base of your skull, wrap around your head, or come with a stiff neck are often connected to the joints and muscles of the neck. These are called tension-type and cervicogenic (neck-related) headaches.',
@@ -272,7 +272,7 @@ export const conditions: Condition[] = [
       'From weekend warriors to competitive athletes, we help you recover faster and perform better using a combination of manual therapy, rehab exercise, and soft-tissue treatment.',
     metaTitle: 'Sports Injury Chiropractor in Rochester, NY',
     metaDescription:
-      'Sports injury care in Rochester, NY for runners, lifters, golfers, and youth athletes. Soft-tissue work, shockwave, BFRT, and return-to-sport rehab.',
+      'Sports injury treatment in Rochester, NY for runners, lifters, golfers, and youth athletes. Soft-tissue work, shockwave, BFRT, and return-to-sport rehab.',
     heading: 'Sports Injury Treatment in Rochester, NY',
     intro: [
       'Whether you lift, run, golf, play hockey, or chase your kids around the yard, an injury that keeps you from training is frustrating. Our goal is to get you back to your sport — and to understand why the injury happened so it is less likely to happen again.',
@@ -325,9 +325,9 @@ export const conditions: Condition[] = [
     name: 'Auto Accident / Whiplash',
     summary:
       'Whiplash and other collision-related injuries need prompt, expert care. We document your injuries thoroughly and guide you through a full recovery.',
-    metaTitle: 'Auto Accident & Whiplash Chiropractor, Rochester',
+    metaTitle: 'Car Accident & Whiplash Care in Rochester, NY',
     metaDescription:
-      'Car accident and whiplash care in Rochester, NY. Thorough exams, clear documentation, and treatment for neck and back injuries after a collision.',
+      'Car accident and whiplash chiropractor in Rochester, NY. Thorough exams, clear documentation, and no-fault claims accepted for neck and back injuries.',
     heading: 'Auto Accident & Whiplash Care in Rochester, NY',
     intro: [
       'Even a low-speed collision can strain the neck and back. Symptoms often show up hours or days later, which is why getting checked after an accident matters even if you feel fine at first.',
@@ -376,7 +376,7 @@ export const conditions: Condition[] = [
       'Herniated or bulging discs can compress nerves and cause significant pain. Flexion distraction, spinal decompression, and targeted rehab can provide lasting relief without surgery.',
     metaTitle: 'Herniated Disc Treatment in Rochester, NY',
     metaDescription:
-      'Non-surgical herniated and bulging disc treatment in Rochester, NY. Flexion distraction, spinal decompression, and rehab for back and leg pain.',
+      'Non-surgical herniated and bulging disc treatment in Rochester, NY. Flexion distraction, spinal decompression, and rehab for back and leg pain. Book online.',
     heading: 'Herniated & Bulging Disc Treatment in Rochester, NY',
     intro: [
       'A herniated or bulging disc happens when the cushion between two vertebrae is injured and irritates nearby tissues or nerves. It can cause intense back pain, leg or arm pain, or both.',
@@ -420,9 +420,9 @@ export const conditions: Condition[] = [
     name: 'Shoulder Pain',
     summary:
       'Rotator cuff issues, impingement, and shoulder stiffness respond well to chiropractic and soft-tissue therapy. We work to restore full range of motion and reduce pain.',
-    metaTitle: 'Shoulder Pain Treatment in Rochester, NY',
+    metaTitle: 'Shoulder Pain & Rotator Cuff Care, Rochester NY',
     metaDescription:
-      'Shoulder pain treatment in Rochester, NY for rotator cuff problems, impingement, and stiffness. Soft-tissue work, shockwave, adjustments, and rehab.',
+      'Shoulder pain relief in Rochester, NY for rotator cuff strains, impingement, and stiffness. Soft-tissue work, shockwave, adjustments, and rehab on Lyell Ave.',
     heading: 'Shoulder Pain Treatment in Rochester, NY',
     intro: [
       'Shoulder pain can make reaching overhead, sleeping on your side, lifting, or swinging a golf club difficult. Because the shoulder depends on the neck, upper back, and shoulder blade to move well, we evaluate all of them.',
@@ -462,9 +462,9 @@ export const conditions: Condition[] = [
     name: 'Hip & Knee Pain',
     summary:
       'Joint pain in the hips and knees often stems from mechanics elsewhere in the body. We treat the whole kinetic chain so you can walk, run, and move with less pain.',
-    metaTitle: 'Hip & Knee Pain Relief in Rochester, NY',
+    metaTitle: 'Hip, Knee & Arthritis Pain Relief, Rochester NY',
     metaDescription:
-      'Hip and knee pain treatment in Rochester, NY, including arthritis-related pain. Joint mobilization, soft-tissue work, shockwave, BFRT, and strength rehab.',
+      'Knee, hip, and arthritis pain relief in Rochester, NY. Joint mobilization, soft-tissue work, shockwave, BFRT, and strength rehab so you can move with less pain.',
     heading: 'Hip & Knee Pain Relief in Rochester, NY',
     intro: [
       'Hip and knee pain can come from the joint itself, the tendons and muscles around it, or the way the foot, knee, hip, and low back work together. We look at the whole chain, not just the spot that hurts.',
@@ -507,9 +507,9 @@ export const conditions: Condition[] = [
     name: 'Plantar Fasciitis',
     summary:
       'Heel and arch pain from plantar fasciitis can sideline even the most active patients. Shockwave therapy, IASTM, and corrective exercise help get you back on your feet.',
-    metaTitle: 'Plantar Fasciitis Treatment in Rochester, NY',
+    metaTitle: 'Plantar Fasciitis & Heel Pain Care, Rochester NY',
     metaDescription:
-      'Plantar fasciitis and heel pain treatment in Rochester, NY. Shockwave therapy, IASTM, and targeted foot and calf exercise for stubborn heel pain.',
+      'Plantar fasciitis and heel pain treatment in Rochester, NY. Shockwave therapy, IASTM, and targeted foot and calf exercise for stubborn heel pain. Book online.',
     heading: 'Plantar Fasciitis & Heel Pain Treatment in Rochester, NY',
     intro: [
       'Plantar fasciitis causes sharp heel or arch pain, often worst with the first steps in the morning or after sitting. It is common in runners, people who stand all day, and anyone who has recently increased walking or activity.',

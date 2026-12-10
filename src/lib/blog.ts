@@ -1,6 +1,10 @@
 export interface BlogPost {
   slug: string
   title: string
+  /** Optional search-result <title>, used as-is (no brand suffix). Defaults to title. */
+  seoTitle?: string
+  /** Optional meta description. Defaults to excerpt. */
+  seoDescription?: string
   excerpt: string
   date: string
   dateModified: string
@@ -1016,6 +1020,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'cupping-therapy-benefits-myths-rochester-ny',
     title: 'Cupping Therapy Explained: Benefits, Myths, and What It Feels Like',
+    seoTitle: 'Cupping Therapy Rochester NY: Benefits, Myths & How It Feels',
+    seoDescription:
+      'Does cupping really work? A Rochester, NY chiropractor covers cupping\'s benefits, pros and cons, myths, the marks it leaves, and what a session feels like.',
     excerpt:
       'Those round marks on athletes have made cupping famous, but what does it actually do? Learn how cupping therapy works, what the research says, the most common myths, and what a session at our Rochester office really feels like.',
     date: '2026-10-15',

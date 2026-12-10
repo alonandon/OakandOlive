@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: condition.metaTitle,
     description: condition.metaDescription,
     path: `/conditions/${condition.slug}`,
+    brand: 'short',
   })
 }
 

@@ -31,21 +31,28 @@ export function buildMetadata({
   description,
   path = '',
   noIndex = false,
+  brand = 'full',
 }: {
   title: string
   description: string
   path?: string
   noIndex?: boolean
+  /** Brand suffix on the <title>: full name, short name, or none (title is used as-is). */
+  brand?: 'full' | 'short' | 'none'
 }) {
   const url = `${siteConfig.url}${path}`
+  const fullTitle =
+    brand === 'none'
+      ? title
+      : `${title} | ${brand === 'short' ? siteConfig.shortName : siteConfig.name}`
   return {
-    title: { absolute: `${title} | ${siteConfig.name}` },
+    title: { absolute: fullTitle },
     description,
     metadataBase: new URL(siteConfig.url),
     alternates: { canonical: url },
     robots: noIndex ? { index: false, follow: false } : { index: true, follow: true },
     openGraph: {
-      title: `${title} | ${siteConfig.name}`,
+      title: fullTitle,
       description,
       url,
       siteName: siteConfig.name,
@@ -54,7 +61,7 @@ export function buildMetadata({
     },
     twitter: {
       card: 'summary_large_image' as const,
-      title: `${title} | ${siteConfig.name}`,
+      title: fullTitle,
       description,
       site: siteConfig.twitterHandle,
     },

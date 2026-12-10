@@ -6,14 +6,17 @@ import { siteConfig } from '@/lib/seo'
 import { getRecentPosts, formatDate } from '@/lib/blog'
 
 
+const HOME_TITLE = 'Chiropractor Rochester & Greece NY | Oak & Olive Chiropractic'
+const HOME_DESCRIPTION =
+  'Chiropractor on Lyell Ave in Rochester, NY, near Greece and Gates. Adjustments, decompression, shockwave, and cupping. Excellus BCBS, Aetna, and MVP accepted.'
+
 export const metadata: Metadata = {
-  title: { absolute: `Chiropractor in Rochester, NY | ${siteConfig.name}` },
-  description:
-    'Chiropractor on Lyell Ave in Rochester, NY, serving Greece, Gates, and Chili. Adjustments, shockwave, cupping, IASTM, and rehab for back, neck, and sports injuries. Book today.',
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   alternates: { canonical: siteConfig.url },
   openGraph: {
-    title: `Chiropractor in Rochester, NY | ${siteConfig.name}`,
-    description: 'Rochester\'s trusted chiropractic practice. Expert spinal care, injury rehabilitation, and hands-on treatment to help you move better, feel better, and live fully.',
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     url: siteConfig.url,
   },
 }
