@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
+import { handleConversionClick } from '@/lib/analytics'
 
 const INTERACTION_EVENTS = ['pointerdown', 'keydown', 'scroll', 'touchstart'] as const
 const FALLBACK_DELAY_MS = 4000
@@ -23,6 +24,9 @@ export default function DeferredAnalytics({ id }: { id: string }) {
     }
     w.gtag('js', new Date())
     w.gtag('config', id)
+
+    // Conversion tracking: phone, email, booking and directions link clicks.
+    document.addEventListener('click', handleConversionClick, { capture: true })
 
     let started = false
     let timer = 0
@@ -47,7 +51,10 @@ export default function DeferredAnalytics({ id }: { id: string }) {
     )
     timer = window.setTimeout(start, FALLBACK_DELAY_MS)
 
-    return cleanup
+    return () => {
+      cleanup()
+      document.removeEventListener('click', handleConversionClick, { capture: true })
+    }
   }, [id])
 
   return null

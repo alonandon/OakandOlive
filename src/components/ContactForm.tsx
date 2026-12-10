@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { trackEvent } from '@/lib/analytics'
 
 interface FormState {
   name: string
@@ -55,6 +56,12 @@ export default function ContactForm() {
       })
 
       if (res.ok) {
+        // No personal details are sent to GA4, only which service was picked.
+        trackEvent('generate_lead', {
+          form_name: 'contact',
+          service: form.service || 'Not selected',
+          page_path: window.location.pathname,
+        })
         setStatus('success')
         setForm(initialState)
       } else {
