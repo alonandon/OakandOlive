@@ -1695,6 +1695,10 @@ export const blogPosts: BlogPost[] = [
     category: 'Treatment Spotlight',
     readTime: '8 min read',
     tags: ['spinal decompression Rochester NY', 'herniated disc chiropractor', 'flexion distraction', 'Cox method', 'decompression machines', 'bulging disc', 'sciatica', 'Rochester NY'],
+    image: '/Hands-On%20Spinal%20Relief%20at%20Oak%20%26%20Olive.png',
+    imageAlt: 'Infographic titled Spinal Decompression Without the Machine: How Flexion-Distraction Treats Herniated Discs, showing a chiropractor at Oak & Olive Chiropractic applying hands-on pressure to the low back of a patient lying face down on a treatment table, with three benefits: hands-on relief with Cox-style flexion-distraction, lower disc pressure to create space for irritated nerves, and restore motion, plus the office address and phone number',
+    imageWidth: 1536,
+    imageHeight: 1024,
     content: `
 <p>If you've been searching for <strong>spinal decompression in Rochester, NY</strong>, you've probably seen ads for big motorized decompression tables, often with a package price and a long list of promises. What a lot of people don't realize is that the goal of those machines (taking pressure off a <a href="/conditions/disc-herniation">herniated or bulging disc</a> and the nerve it's irritating) can also be reached with a hands-on technique chiropractors have used and studied for decades: <strong>flexion-distraction</strong>.</p>
 <p>At <a href="/about">Oak &amp; Olive Chiropractic</a> on Lyell Ave, flexion-distraction is one of the main tools we use for disc-related low back pain and <a href="/blog/sciatica-symptoms-causes-non-surgical-relief">sciatica</a>. Here's how it works, how it compares to machine-based decompression, and what to expect if you're dealing with a herniated disc.</p>
