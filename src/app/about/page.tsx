@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { buildMetadata, siteConfig } from '@/lib/seo'
-import { breadcrumbSchema } from '@/lib/schema'
+import { breadcrumbSchema, teamSchema } from '@/lib/schema'
 
 export const metadata: Metadata = buildMetadata({
   title: 'About Us & Our Team',
@@ -42,6 +42,7 @@ export default function AboutPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(teamSchema()) }} />
 
       {/* Hero */}
       <section className="bg-olive-950 pt-32 pb-20 relative overflow-hidden" aria-labelledby="about-hero-heading">

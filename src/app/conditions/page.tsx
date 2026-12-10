@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { buildMetadata } from '@/lib/seo'
+import { buildMetadata, siteConfig } from '@/lib/seo'
+import { breadcrumbSchema } from '@/lib/schema'
 import { conditions, conditionNameLower, serviceLabels } from '@/lib/conditions'
 
 export const metadata: Metadata = buildMetadata({
@@ -11,8 +12,14 @@ export const metadata: Metadata = buildMetadata({
 })
 
 export default function ConditionsPage() {
+  const breadcrumb = breadcrumbSchema([
+    { name: 'Home', url: siteConfig.url },
+    { name: 'Conditions', url: `${siteConfig.url}/conditions` },
+  ])
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       {/* ── Hero ── */}
       <section className="bg-olive-950 pt-32 pb-20 lg:pt-40 lg:pb-28" aria-labelledby="conditions-hero-heading">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

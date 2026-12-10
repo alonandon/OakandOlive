@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { buildMetadata, siteConfig } from '@/lib/seo'
-import { breadcrumbSchema, faqSchema } from '@/lib/schema'
+import { breadcrumbSchema, conditionPageSchema, faqSchema } from '@/lib/schema'
 import { conditions, conditionNameLower, getCondition, serviceLabels } from '@/lib/conditions'
 import { getBlogPost } from '@/lib/blog'
 
@@ -50,6 +50,16 @@ export default function ConditionPage({ params }: Props) {
     { name: condition.name, url: pageUrl },
   ])
   const faqMarkup = faqSchema(condition.faqs)
+  const medicalPage = conditionPageSchema({
+    url: pageUrl,
+    title: condition.metaTitle,
+    description: condition.metaDescription,
+    conditionName: condition.name,
+    symptoms: condition.symptoms,
+    treatments: condition.services
+      .filter((id) => id in serviceLabels)
+      .map((id) => ({ name: serviceLabels[id], url: `${siteConfig.url}/services#${id}` })),
+  })
 
   const relatedPosts = condition.relatedPosts
     .map((slug) => getBlogPost(slug))
@@ -61,6 +71,7 @@ export default function ConditionPage({ params }: Props) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqMarkup) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(medicalPage) }} />
 
       {/* Hero */}
       <section className="bg-olive-950 pt-32 pb-16 lg:pt-40 lg:pb-20" aria-labelledby="condition-heading">

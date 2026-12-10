@@ -53,7 +53,7 @@ export default function BlogPostPage({ params }: Props) {
     datePublished: post.date,
     dateModified: post.dateModified,
     slug: post.slug,
-    authorName: post.author,
+    image: post.image,
   })
 
   return (

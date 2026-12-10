@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 import DeferredAnalytics from '@/components/DeferredAnalytics'
 import WelcomeModal from '@/components/WelcomeModal'
 import { siteConfig } from '@/lib/seo'
-import { localBusinessSchema } from '@/lib/schema'
+import { localBusinessSchema, websiteSchema } from '@/lib/schema'
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -90,6 +90,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }}
         />
       </head>
       <body>
