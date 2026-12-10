@@ -915,11 +915,11 @@ export const conditions: Condition[] = [
       'Low back, pelvic, hip, and sciatic pain are common as your body changes during pregnancy. Gentle chiropractic care adapted for each trimester can help you stay comfortable and active.',
     metaTitle: 'Prenatal Chiropractic Care in Rochester, NY',
     metaDescription:
-      'Prenatal chiropractic care in Rochester, NY for pregnancy back pain, pelvic and SI joint pain, and sciatica. Gentle, pregnancy-safe positioning and exercise.',
+      'Prenatal chiropractic care in Rochester, NY for pregnancy back pain, pelvic and SI joint pain, and sciatica. Gentle adjustments on tables that adapt to pregnancy.',
     heading: 'Prenatal Chiropractic & Pregnancy Back Pain Care in Rochester, NY',
     intro: [
       "Back and pelvic pain affect a large share of pregnant women, especially in the second and third trimesters. As your baby grows, your center of gravity shifts, your posture changes, and the hormone relaxin loosens the ligaments around the pelvis.",
-      'At Oak & Olive Chiropractic we adapt every part of care for pregnancy, from positioning to technique, and we are happy to coordinate with your OB or midwife.',
+      'At Oak & Olive Chiropractic we adapt care for each stage of pregnancy, and we are happy to coordinate with your OB or midwife.',
     ],
     symptoms: [
       'Low back pain that builds through the day',
@@ -937,7 +937,7 @@ export const conditions: Condition[] = [
     ],
     approach: [
       'Care starts with a history and exam that cover your pregnancy, your symptoms, and any guidance from your OB or midwife. We do not take x-rays in our office.',
-      'Treatment uses pregnancy-friendly positioning, such as side-lying and supportive pillows, so there is no pressure on your belly. Gentle, low-force adjustments for the pelvis and low back, soft-tissue work for the hips and glutes, and simple exercises for hip and core support make up most plans.',
+      'Our chiropractic tables adjust to accommodate a growing belly, so you can be treated comfortably throughout pregnancy. Gentle, low-force adjustments for the pelvis and low back, soft-tissue work for the hips and glutes, and simple exercises for hip and core support make up most plans.',
       'We also share tips on sleep positions, lifting, and staying active, and we continue care after delivery to help with the postpartum back, pelvis, and posture changes that come with feeding and carrying a newborn.',
     ],
     services: ['cmt', 'iastm', 'exercise'],
@@ -953,17 +953,17 @@ export const conditions: Condition[] = [
       {
         question: 'Is chiropractic care safe during pregnancy?',
         answer:
-          'For most low-risk pregnancies, gentle chiropractic care with pregnancy-adapted positioning is considered safe. Let your OB or midwife know you are seeing us, and tell us about any complications so we can plan care that fits.',
+          'For most low-risk pregnancies, gentle chiropractic care adapted for pregnancy is considered safe. Let your OB or midwife know you are seeing us, and tell us about any complications so we can plan care that fits.',
       },
       {
         question: 'Can a chiropractor help sciatica during pregnancy?',
         answer:
-          'Often, yes. Much of the "sciatica" in pregnancy comes from the pelvis, SI joints, and tight hip muscles. Gentle pelvic adjustments, soft-tissue work, and positioning changes help many patients.',
+          'Often, yes. Much of the "sciatica" in pregnancy comes from the pelvis, SI joints, and tight hip muscles. Gentle pelvic adjustments, soft-tissue work, and targeted exercises help many patients.',
       },
       {
         question: 'When during pregnancy can I start chiropractic care?',
         answer:
-          'You can start in any trimester, and many patients continue after delivery. We adjust techniques and positioning as your pregnancy progresses.',
+          'You can start in any trimester, and many patients continue after delivery. We adapt techniques and set up the table to fit you as your pregnancy progresses.',
       },
     ],
     relatedPosts: [
