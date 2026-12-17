@@ -1286,8 +1286,8 @@ export const blogPosts: BlogPost[] = [
     category: 'Chiropractic Care',
     readTime: '9 min read',
     tags: ['can neck pain cause headaches', 'cervicogenic headache', 'headache with neck pain', 'tension headache', 'migraines', 'Rochester NY'],
-    image: '/Headaches%20and%20Migraines%20Neck%20Pain.png',
-    imageAlt: 'Infographic on whether neck pain can cause headaches: a woman holding her neck and temple, four clues your neck may be involved (headaches that start at the back of the head or neck, limited or painful head turning, pressing on the base of the skull brings on your familiar headache, and headaches after long workdays, drives, or a car accident), and contact details for Oak & Olive Chiropractic in Rochester, NY',
+    image: '/Neck%20Pain%20Headache%20Relief%20Guide.png',
+    imageAlt: 'Can neck pain cause headaches? Infographic from Oak & Olive Chiropractic showing a woman with a headache and neck nerves highlighted, four signs your headache may be coming from your neck (starts at the base of the skull and spreads forward, headache and neck pain on the same side, turning your head is stiff or makes it worse, shows up after desk work, a long drive, or a car accident), and the clinic address and phone in Rochester, NY',
     imageWidth: 1536,
     imageHeight: 1024,
     content: `
